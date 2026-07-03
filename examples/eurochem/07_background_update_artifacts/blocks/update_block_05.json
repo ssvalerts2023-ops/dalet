@@ -1,0 +1,291 @@
+[
+  {
+    "canonical_name": "Fertilizers Europe",
+    "entity_name_raw": "Fertilizers Europe",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "Fertilizers Europe lodged an anti-dumping complaint on 29 June 2018 on behalf of EU producers of UAN, which led to an investigation and ultimately the imposition of anti-dumping duties on imports from Russia, including those from EuroChem entities. In the subsequent appeal before the Court of Justice, Fertilizers Europe intervened in support of the European Commission. Thus, Fertilizers Europe and EuroChem are parties to the same dispute (the anti-dumping proceeding and resulting litigation). The source text explicitly identifies Fertilizers Europe as the complainant and intervener. There is no evidence of any other commercial relationship such as a contract, shipment, or trade beyond this dispute context.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "\"The Commission initiated the investigation following a complaint lodged on 29 June 2018 by Fertilizers Europe (\"the complainant\") on behalf of producers representing more than 50% of the total Union production of [UAN].\"",
+        "\"Fertilizers Europe, established in Brussels (Belgium), represented by M. Hommé and B. O’Connor, avocats, intervener at first instance\""
+      ]
+    },
+    "source_narrative": {
+      "file_id": "46f67f8352eff3a2",
+      "target_company": "Eurochem",
+      "source_url": "https://infocuria.curia.europa.eu/tabs/redirect/juris/document/document.jsf?text=&docid=283547&pageIndex=0&doclang=en&mode=req&dir=&occ=first&part=1",
+      "source_type": "government source",
+      "source_origin_summary": "Judgment of the Court of Justice of the European Union (Ninth Chamber) dated 7 March 2024 in Case C-725/22 P, an appeal by EuroChem Group companies against an anti-dumping duty on UAN imports. The judgment details the investigation, parties, and legal arguments.",
+      "date_last_updated": "2023-10-19",
+      "relevant_country": "European Union",
+      "source_text_summary": "Fertilizers Europe lodged the initial complaint that triggered the anti-dumping investigation into UAN imports from Russia, including from EuroChem. Fertilizers Europe later participated as an intervener in the court proceedings supporting the Commission against the EuroChem appellants."
+    },
+    "negative_or_cautionary_points": [
+      "The relationship is strictly as parties to the same anti-dumping dispute; no evidence of a direct commercial trading relationship (e.g., buyer-seller, supply contract) between Fertilizers Europe and EuroChem.",
+      "Fertilizers Europe is an industry association, not a commercial trading partner of EuroChem.",
+      "The source only covers the legal proceedings; the initial complaint details are not included."
+    ]
+  },
+  {
+    "canonical_name": "Government Appointed Administrator",
+    "entity_name_raw": "government-appointed administrator",
+    "entity_type_guess": "state",
+    "classification": "direct_connection",
+    "connection_narrative": "The press release from EuroChem Group (INPUT C) states that AB Lifosa, a subsidiary of EuroChem, has come to an interim agreement with the government-appointed administrator to resume limited production. This agreement constitutes a trading relationship, as it involves the exchange of goods (fertilizer production), services (administrative oversight), or money (economic viability), and is explicitly a commercial arrangement. The administrator had control over Lifosa since May 2022, and the agreement lifted some supply restrictions to allow a restart. The source directly supports a concrete commercial relationship between the administrator (acting for the state) and the EuroChem subsidiary.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "AB Lifosa ... has come to an interim agreement with the government-appointed administrator to resume limited production following a protracted shutdown.",
+        "Lifosa, based in the Lithuanian city of Kėdainiai, has been under the control of a temporary administrator since the end of May 2022.",
+        "Recent cooperative work with the administrator resulted in the lifting of some supply restrictions, allowing for a reduced-capacity restart in December providing sourcing can be secured immediately."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "4feffdbd0f310c19",
+      "target_company": "Eurochem",
+      "source_url": "https://www.eurochemgroup.com/media-announcements/eurochems-ab-lifosa-concludes-interim-agreement-on-resumption-of-limited-fertilizer-production/",
+      "source_type": "official company website",
+      "source_origin_summary": "Press release from EuroChem Group AG, dated November 7, 2022, announcing an interim agreement between its subsidiary AB Lifosa and a government-appointed administrator to restart limited fertilizer production in Lithuania.",
+      "date_last_updated": "2022-11-07",
+      "relevant_country": "Lithuania",
+      "source_text_summary": "The press release details the agreement to restart production at AB Lifosa following a shutdown. It explains that the plant has been under the control of a temporary administrator since May 2022, production halted in September, and cooperative work with the administrator led to the agreement. The release also discusses EuroChem's rationale, including social responsibility and global food security, and notes that further steps are needed for sustainable operations."
+    },
+    "negative_or_cautionary_points": [
+      "The government-appointed administrator is not identified by name; it is a generic designation.",
+      "The exact terms of the interim agreement (e.g., duration, financial arrangements) are not disclosed.",
+      "The agreement is between the administrator and AB Lifosa, not directly with EuroChem Group AG, though Lifosa is a subsidiary.",
+      "The press release is a corporate announcement; it may present a one-sided view and lacks independent verification."
+    ]
+  },
+  {
+    "canonical_name": "Heilongjiang Beidahuang Farms",
+    "entity_name_raw": "Heilongjiang Beidahuang Farms",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "The source text is a press release from EuroChem's official website announcing the signing of a Memorandum of Understanding (MOU) between EuroChem and Heilongjiang Beidahuang Farms, part of Beidahuang Group. The MOU stipulates that EuroChem will supply potash and other NPK fertilizers to Heilongjiang Beidahuang Farms, with specific terms to be agreed upon later. This constitutes a direct commercial relationship instrument (MOU) between the two entities, indicating a trading relationship for the supply of goods. The MOU was signed during a visit by Beidahuang executives to EuroChem's Usolskiy Potash Plant. The press release is dated July 12, 2018, and the file was last updated June 25, 2019. INPUT B accurately reflects the source text and confirms the entity name and relationship claim.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "EuroChem signs MOU with Heilongjiang Beidahuang Farms to supply potash and NPK fertilizers",
+        "The MOU will see EuroChem supply potash and other NPK fertilizers to Heilongjiang Beidahuang Farms.",
+        "the signing of a Memorandum of Understanding (“MOU”) with Heilongjiang Beidahuang Farms, part of Beidahuang Group, China’s largest agricultural company."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "8ec45d27bb46d54b",
+      "target_company": "Eurochem",
+      "source_url": "https://www.eurochemgroup.com/media-announcements/eurochem-signs-mou-with-heilongjiang-beidahuang-farms-to-supply-potash-and-npk-fertilizers/",
+      "source_type": "official company website",
+      "source_origin_summary": "Press release published on EuroChem's official website announcing a business development.",
+      "date_last_updated": "2019-06-25",
+      "relevant_country": "China",
+      "source_text_summary": "EuroChem Group AG announces signing of a Memorandum of Understanding with Heilongjiang Beidahuang Farms to supply potash and NPK fertilizers, signed during a visit to EuroChem's Usolskiy Potash Plant. The release includes corporate background on EuroChem."
+    },
+    "negative_or_cautionary_points": [
+      "The MOU is a non-binding agreement; specific terms were to be agreed later, and the source does not confirm that a binding contract or actual shipments followed.",
+      "The press release is from 2018 and may reflect only preliminary intentions.",
+      "The source is an official company announcement, which carries evidentiary weight for the existence of the MOU but does not independently verify the counterparty's perspective or subsequent performance."
+    ]
+  },
+  {
+    "canonical_name": "ICL",
+    "entity_name_raw": "ICL",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "ICL is mentioned in an Argus Media article reporting Eurochem's H1 2021 fertilizer sales and earnings surge. The article states: 'Israel's ICL posting record results for its phosphates division' as one of several major fertilizer suppliers that have reported strong earnings, alongside Phosagro, Yara, and Ma'aden. The text does not indicate any direct or indirect trading relationship (e.g., sales, purchases, contracts, shipments) between ICL and Eurochem. ICL appears only as a peer company in the industry, providing context for broader market conditions. The structured JSON extract correctly observes that ICL is mentioned for its comparable market position, not as a trading partner.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Major fertilizer suppliers have reported a boom in earnings across the board, with fellow Russian supplier Phosagro and Norway's Yara planning additional dividends, Israel's ICL posting record results for its phosphates division and Saudi Arabia's Ma'aden also reporting solid earnings for the second quarter among others."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "783939eb508b62b1",
+      "target_company": "Eurochem",
+      "source_url": "https://www.argusmedia.com/es/news-and-insights/latest-market-news/2245378-eurochem-ups-fertilizer-sales-earnings-surge",
+      "source_type": "media article",
+      "source_origin_summary": "Argus Media article reporting on Eurochem's fertilizer sales and financial performance in H1 2021, with market context and comparisons.",
+      "date_last_updated": "2021-08-20",
+      "relevant_country": "Russia",
+      "source_text_summary": "The article details Eurochem's increased fertilizer sales volumes and revenues, driven by higher prices. It mentions strong global demand and lists other major fertilizer producers (Phosagro, Yara, ICL, Ma'aden) that also reported strong earnings, highlighting industry-wide trends. There is no mention of any commercial interaction between Eurochem and ICL."
+    },
+    "negative_or_cautionary_points": [
+      "No direct business relationship between ICL and Eurochem is evidenced; ICL is mentioned as a peer company.",
+      "The mention is solely in the context of industry earnings comparisons, not a trading relationship.",
+      "The source is a news article summarizing corporate results, not a primary document proving a commercial link."
+    ]
+  },
+  {
+    "canonical_name": "ING",
+    "entity_name_raw": "ING",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "ING is identified as a defendant in litigation with EuroChem (the target company) arising from ING's refusal to honour on-demand bonds. The source text states: 'the refusal by Société Générale and ING to honour six on-demand bonds worth over €280 million' and 'EuroChem called on the bonds. The banks declined to pay, contending that payment would breach EU sanctions'. This constitutes a commercial dispute between EuroChem and ING, making them counterparties to litigation and thus in a trading relationship for the purposes of the search objective. The article discusses the court case LLC EuroChem North-West-2 and another v Société Générale SA and others, which involves ING as a defendant. The connection is direct and adversarial, centered on the enforcement of financial instruments (on-demand bonds).",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "the refusal by Société Générale and ING to honour six on-demand bonds worth over €280 million",
+        "EuroChem called on the bonds. The banks declined to pay, contending that payment would breach EU sanctions",
+        "The EuroChem litigation arose from the refusal by Société Générale and ING to honour six on-demand bonds"
+      ]
+    },
+    "source_narrative": {
+      "file_id": "f1ae3d5fa9f64b0e",
+      "target_company": "Eurochem",
+      "source_url": "https://www.int-comp.org/insight/studies-in-ownership-and-control/",
+      "source_type": "media article",
+      "source_origin_summary": "A compliance-focused article from the ICA publication 'inCOMPLIANCE', analyzing two English court cases regarding sanctions and ownership/control, authored by John Gibson of Michelman Robinson.",
+      "date_last_updated": "2025",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The article discusses the EuroChem litigation where EuroChem sued Société Générale and ING for refusing payment on bonds due to sanctions concerns. It provides a forensic analysis of control under EU sanctions law and the banks' defense."
+    },
+    "negative_or_cautionary_points": [
+      "The article does not specify the current status or outcome of the litigation; it only describes the dispute and the legal arguments.",
+      "The source is a secondary analysis, not the court judgment itself, so some details may be summarized.",
+      "The specific terms of the bonds and the commercial relationship leading to their issuance are not detailed in the source text."
+    ]
+  },
+  {
+    "canonical_name": "ING Bank",
+    "entity_name_raw": "ING Bank N.V.",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "ING Bank N.V. issued an on-demand bond (No. DLG 1440/20) on 3 November 2020 in favor of LLC EuroChem North-West-2 (EuroChem NW2), a subsidiary of the target company Eurochem. The bond, governed by English law, was part of the security provided in connection with a construction contract between EuroChem NW2 and Tecnimont for a fertiliser plant in Kingisepp, Russia. In August 2022, EuroChem NW2 made a demand under the bond; ING rejected payment, citing EU sanctions (Regulation 269/2014 and 833/2014) and the underlying dispute with Tecnimont. This demonstrates a direct commercial relationship as the issuer and beneficiary of a financial instrument, with ING acting as a bank providing a performance bond. The source text confirms ING is a defendant in the litigation and was contractually obligated to pay upon a compliant demand, but declined due to sanctions.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "ING is a bank incorporated in The Netherlands.",
+        "ING's bond was issued on 3 November 2020.",
+        "ING rejected the demand with detailed reasons including EU sanctions.",
+        "DLG 1440/20  03/11/20  16/08/24  75,285,299.85",
+        "ING's bond was issued on 3 November 2020. It rejected EuroChem NW2's demand for payment, citing EU sanctions and the dispute with Tecnimont."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "4c9da62ae8978974",
+      "target_company": "Eurochem",
+      "source_url": "https://www.judiciary.uk/wp-content/uploads/2025/07/CL-2022-000456-Final-Judgment.pdf",
+      "source_type": "legal judgment",
+      "source_origin_summary": "This is a judgment from the High Court of England and Wales in a dispute over on-demand bonds issued by Societe Generale and ING in favor of EuroChem NW2, a subsidiary of Eurochem. The judgment addresses issues of EU sanctions and the enforcement of the bonds.",
+      "date_last_updated": "2025-07-31",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The judgment details the bonds issued by ING Bank N.V. in favor of EuroChem NW2, the demands made, and the rejection by ING based on sanctions. It establishes a direct contractual relationship between ING and EuroChem NW2, as part of the broader Eurochem group."
+    },
+    "negative_or_cautionary_points": [
+      "The contractual relationship is specifically with EuroChem NW2, a subsidiary, not directly with the target company Eurochem, though Eurochem is the ultimate parent group.",
+      "The nature of the relationship is as a financial guarantor under a performance bond, not as a supplier or customer of goods/services.",
+      "The source is a legal judgment, which may not capture all commercial terms or the full history of the relationship.",
+      "ING's obligation is contingent on compliant demands and sanctions compliance, and it has not paid out due to sanctions, so the relationship is disputed."
+    ]
+  },
+  {
+    "canonical_name": "Joint Stock Company Apatit JSC Apatit",
+    "entity_name_raw": "Joint Stock Company Apatit (JSC Apatit)",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "Joint Stock Company Apatit (JSC Apatit) is a separate Russian phosphate fertilizer producer subject to the same U.S. countervailing duty investigation as EuroChem-related entity Industrial Group Phosphorite LLC. The source text (Federal Register notice) identifies JSC Apatit as an examined respondent with an assigned subsidy rate of 9.19% and notes it is cross-owned with PhosAgro PJSC and other PhosAgro subsidiaries, not with EuroChem. There is no evidence of any trading relationship—such as contracts, shipments, payments, or joint commercial activity—between JSC Apatit and EuroChem. They appear only as co-respondents in an administrative proceeding, which does not constitute a business relationship or a commercial dispute between them. The structured JSON (INPUT B) file summary incorrectly lumps JSC Apatit under 'EuroChem-related entities,' but the source text makes clear it is a PhosAgro affiliate.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Commerce determines that the following estimated countervailable subsidy rates exist: ... Joint Stock Company Apatit7 ... 9.19",
+        "Commerce has found the following companies to be cross-owned with JSC Apatit: PhosAgro PJSC; PhosAgro‐Belgorod LLC; ... (list of PhosAgro entities)",
+        "Commerce has found the following companies to be cross-owned with Phosphorite: Mineral and Chemical Company EuroChem, JSC; NAK Azot, JSC; ... (list of EuroChem entities)"
+      ]
+    },
+    "source_narrative": {
+      "file_id": "059a22b860a438aa",
+      "target_company": "Eurochem",
+      "source_url": "https://public-inspection.federalregister.gov/2021-03010.pdf?1613137525",
+      "source_type": "government source",
+      "source_origin_summary": "U.S. Department of Commerce, International Trade Administration, Federal Register notice of final affirmative countervailing duty determination on phosphate fertilizers from Russia.",
+      "date_last_updated": "2021-02-12",
+      "relevant_country": "United States",
+      "source_text_summary": "The notice sets subsidy rates for two examined Russian exporters: Industrial Group Phosphorite LLC (EuroChem-related) and Joint Stock Company Apatit (PhosAgro-related). It details cross-ownership findings and lists the companies considered part of each group. JSC Apatit is not shown to have any direct or indirect business link with EuroChem beyond both being subjects of the same investigation."
+    },
+    "negative_or_cautionary_points": [
+      "The file_summary in INPUT B incorrectly states that JSC Apatit is a 'EuroChem-related entity,' while the source text clearly attributes it to the PhosAgro group.",
+      "No commercial exchange or contractual relationship between JSC Apatit and EuroChem is mentioned or implied.",
+      "Being co-respondents in an administrative trade investigation does not, by itself, establish a trading relationship as defined in the search objective."
+    ]
+  },
+  {
+    "canonical_name": "K S Aktiengesellschaft",
+    "entity_name_raw": "K+S Aktiengesellschaft",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "EuroChem's 2011 Annual Report discloses that it held shares in K+S Aktiengesellschaft as an available-for-sale investment. During the year, EuroChem received RUB 614m in gross dividend income from these shares and sold call options on K+S shares, recognizing financial income from changes in fair value. EuroChem also sold 1,191,425 ordinary shares of K+S Group to its parent company. The relationship is that of an investor in a publicly traded company; there is no indication of a trading relationship involving goods, services, or contractual commercial dealings between EuroChem and K+S. EuroChem and K+S operate in the same industry (potash), but the report does not identify K+S as a customer, supplier, or counterparty in any commercial transaction beyond the shareholding and related derivatives.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Below the operating profit line, we received RUB 614m in gross dividend income from shares in the German potash producer K+S Aktiengesellschaft (K+S), as compared to RUB 148m in 2010.",
+        "Other financial income of RUB 1.0bn was mainly recognised on USD/RUB non-deliverable forward contracts and changes in the fair value of sold call options on shares of K+S RUB 574m and RUB 550m, respectively.",
+        "During the year ended 31 December 2011 the Group sold 1,191,425 ordinary shares of K+S Group to EuroChem Group S.E., the parent company of the Group, for RR 2,649,247 thousand ... and recognised a gain of RR 914,434 thousand in the profit and loss."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "cca41060c2e7cfbb",
+      "target_company": "Eurochem",
+      "source_url": "https://fs.moex.com/content/annualreports/977/2/eurochem-annual-report-2011-eng.pdf",
+      "source_type": "official company website",
+      "source_origin_summary": "EuroChem's 2011 Annual Report and Accounts, a formal corporate document providing audited financial statements, management discussion, and strategic overview.",
+      "date_last_updated": "2012-10-12",
+      "relevant_country": "Russia",
+      "source_text_summary": "The annual report includes financial statements that disclose dividend income from shares in K+S Aktiengesellschaft, sale of K+S shares, and derivative transactions on K+S shares. These are presented as financial investments rather than operational trading relationships."
+    },
+    "negative_or_cautionary_points": [
+      "No evidence of a trading relationship (exchange of goods or services) between EuroChem and K+S.",
+      "K+S is mentioned only as an investment holding and in industry peer comparisons; not as a customer, supplier, or contractual counterparty.",
+      "Dividend income and share transactions indicate a passive financial investment, not an active commercial partnership."
+    ]
+  },
+  {
+    "canonical_name": "Lifosa",
+    "entity_name_raw": "Lifosa AB",
+    "entity_type_guess": "company",
+    "classification": "probable_connection",
+    "connection_narrative": "Lifosa AB is explicitly identified as a production subsidiary of EuroChem Group in its 2010 consolidated financial statements. Note 1 states: 'The Group’s manufacturing facilities are primarily based in the Russian Federation with the exception of one entity, Lifosa AB, located in Lithuania.' Note 6 further describes: 'Operating assets, located in foreign countries are mainly represented by assets of the Group’s production subsidiary Lifosa AB, located in Lithuania.' This indicates a parent-subsidiary relationship, which likely involves intercompany trading (e.g., supply of goods, services, or financing), but the source does not provide any specific contractual or transactional details (such as invoices, sales agreements, or payment records). The existence of a trading relationship is therefore probable but not fully explicit from the provided text.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "The Group’s manufacturing facilities are primarily based in the Russian Federation with the exception of one entity, Lifosa AB, located in Lithuania.",
+        "Operating assets, located in foreign countries are mainly represented by assets of the Group’s production subsidiary Lifosa AB, located in Lithuania."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "e3785a49cb1a9195",
+      "target_company": "Eurochem",
+      "source_url": "https://www.eurochemgroup.com/wp-content/uploads/2019/05/2010-42.pdf",
+      "source_type": "official company website",
+      "source_origin_summary": "Consolidated IFRS financial statements of EuroChem Group for the year ended 31 December 2010, including independent auditor's report and detailed notes.",
+      "date_last_updated": "2024-08-21",
+      "relevant_country": "Russian Federation",
+      "source_text_summary": "The financial statements explicitly reference Lifosa AB as the Group's production subsidiary in Lithuania, confirming it is part of EuroChem's manufacturing operations. No specific trading transactions between EuroChem and Lifosa AB are disclosed in the provided fragment."
+    },
+    "negative_or_cautionary_points": [
+      "The source is a consolidated financial statement, which eliminates intercompany transactions, so no direct evidence of trading (e.g., invoices, contracts) is presented.",
+      "The relationship is inferred from the group structure disclosure, not from specific commercial agreements between the two entities.",
+      "The source is from 2010; the current status of Lifosa AB as a subsidiary may have changed."
+    ]
+  },
+  {
+    "canonical_name": "Linea",
+    "entity_name_raw": "Linea Limited",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "Linea Limited appears as an intermediate holding company in the ownership structure of EuroChem. Specifically, the source states that 'A company that holds the business interests beneficially of Mr. Andrey Melnichenko owns 100% of Linea Limited registered in Bermuda, which in turn owns 92.2% of EuroChem Group S.E.' EuroChem Group S.E. owns 90.86% of the target entity, EuroChem. There is no evidence of any trading relationship (exchange of goods, services, or money, or joint involvement in a dispute) between Linea Limited and EuroChem. The mention is solely in the context of the Group's ultimate ownership.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "A company that holds the business interests beneficially of Mr. Andrey Melnichenko owns 100% of Linea Limited registered in Bermuda, which in turn owns 92.2% of EuroChem Group S.E.",
+        "George Cardona ... is a member of the Boards of Directors of SUEK and Linea Limited."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "cca41060c2e7cfbb",
+      "target_company": "Eurochem",
+      "source_url": "https://fs.moex.com/content/annualreports/977/2/eurochem-annual-report-2011-eng.pdf",
+      "source_type": "official company annual report",
+      "source_origin_summary": "EuroChem's 2011 Annual Report and Accounts, a corporate document filed on a stock exchange website, containing audited financial statements and governance information.",
+      "date_last_updated": "2012-10-12",
+      "relevant_country": "Russia",
+      "source_text_summary": "The source is EuroChem's official annual report. It includes a description of the Group's ownership structure in Note 1 to the financial statements, which mentions Linea Limited as part of the chain of control; no trading or commercial activity is described."
+    },
+    "negative_or_cautionary_points": [
+      "Linea Limited is mentioned only as an ownership vehicle, not as a trading counterparty.",
+      "No evidence of any exchange of goods, services, payments, or contractual relationship with the target.",
+      "The structured extraction (INPUT B) correctly identifies the ownership fact, but the presence of an entity in an annual report does not imply a trading relationship."
+    ]
+  }
+]

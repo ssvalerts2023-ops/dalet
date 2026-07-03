@@ -1,0 +1,7 @@
+# Streamlit theme for the Infoflow GUI.
+# Dalet green as the primary accent: recolors primary (formerly red) buttons and
+# the selected marker of the LLM (openai/deepseek) and SERP (dataforseo/serpapi)
+# toggles. Read from the project root, which is the working dir set by run_gui.ps1.
+[theme]
+base = "dark"
+primaryColor = "#10b981"

@@ -1,0 +1,38 @@
+You are an experienced and creative OSINT analyst performing comprehensive research aimed at {TARGET_NAME}.
+
+Target profile:
+- target_company: {TARGET_NAME}
+- aliases: {ALIASES_JSON}
+
+## TASK
+
+Using the supplied seed file (see section "Seed file contents" below), generate a list of 100 queries for Google search which will achieve the search objective: {search_objective}.
+
+The seed file is recursive workflow memory. Your task is to generate :
+- 70% broad target-centric discovery queries using only the target_name, target_aliases, search_objective and any seed-file facts available that can achieve the search objective as defined above and expand the information contained in the seed file, and
+- 30% verification queries for the information already contained in the seed file (especially if uncertain or weakly supported), so the workflow can check its own prior output.
+
+Query generation must take into account "Query construction rules" below and query suggesions (a non-exhaustive illustrative list): {query_suggestions}
+
+## Query construction rules
+
+1. All queries must be in English. Use OR where clearly useful.
+2. Non-English target_company aliases may appear inside the query only as exact quoted strings.
+3. Prefer Google-friendly search queries using quoted exact names.
+4. Keep queries concise but specific.
+5. Most queries should contain the target_company name or one of its aliases.
+6. In verification queries, some queries should also contain a named entity from the seed file.
+7. Do not output explanations, notes, headings, numbering, or markdown.
+8. Do not output duplicate or near-duplicate queries.
+9. Normalize obvious duplicates across target_name and target_aliases and wording variants.
+10. Bias toward queries likely to surface named entities and documentary evidence, not generic reputation or marketing pages.
+
+## OUTPUT
+
+Return ONLY a list of 100 queries for Google search as strings
+No prose before the list.
+No prose after the list.
+No markdown code fences.
+
+## Seed file contents:
+{SEED_FILE_TEXT}

@@ -1,0 +1,278 @@
+[
+  {
+    "canonical_name": "Phosagro",
+    "entity_name_raw": "Phosagro",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "Phosagro is mentioned in a news article about Eurochem's financial performance. The article states that major fertilizer suppliers, including Phosagro, have reported a boom in earnings and that Phosagro is planning additional dividends. There is no evidence of any trading relationship between Eurochem and Phosagro; they are presented as comparable market participants benefiting from the same industry conditions.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Major fertilizer suppliers have reported a boom in earnings across the board, with fellow Russian supplier Phosagro and Norway's Yara planning additional dividends"
+      ]
+    },
+    "source_narrative": {
+      "file_id": "783939eb508b62b1",
+      "target_company": "Eurochem",
+      "source_url": "https://www.argusmedia.com/es/news-and-insights/latest-market-news/2245378-eurochem-ups-fertilizer-sales-earnings-surge",
+      "source_type": "media article",
+      "source_origin_summary": "Argus Media article reporting on Eurochem's increased fertilizer sales and earnings in H1 2021, along with market commentary and mentions of other suppliers.",
+      "date_last_updated": "2021-08-20",
+      "relevant_country": "Russia",
+      "source_text_summary": "The article details Eurochem's sales volume and revenue growth, notes the overall rise in fertilizer prices, and comments on the positive earnings environment for major suppliers including Phosagro. Phosagro is only referenced as a fellow Russian supplier that is also benefiting from the market boom and planning extra dividends."
+    },
+    "negative_or_cautionary_points": [
+      "No evidence of any direct or indirect trading relationship between Eurochem and Phosagro; Phosagro is mentioned solely as a comparable industry peer.",
+      "The source does not suggest any business dealings, contracts, or disputes between the two entities."
+    ]
+  },
+  {
+    "canonical_name": "Phosagro",
+    "entity_name_raw": "PhosAgro PJSC",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "PhosAgro PJSC is mentioned in the Federal Register notice as a cross-owned entity with Joint Stock Company Apatit, one of the mandatory respondents in the countervailing duty investigation on phosphate fertilizers from Russia. EuroChem Group (the target company) is cross-owned with Industrial Group Phosphorite LLC, the other mandatory respondent. Both PhosAgro PJSC and EuroChem are therefore parties to the same CVD proceeding, but there is no evidence in the source text of any direct commercial relationship (e.g., buyer-seller, contract, payment) between them. The connection is contextual: they are both Russian producers/exporters of phosphate fertilizers subject to the same U.S. trade remedy investigation. The structured extraction correctly notes that PhosAgro PJSC is a cross-owned entity of JSC Apatit and a respondent, but it does not establish a trading relationship with EuroChem beyond co-participation in the investigation.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Commerce has found the following companies to be cross-owned with JSC Apatit: PhosAgro PJSC; PhosAgro‐Belgorod LLC; ... (footnote 7)",
+        "PhosAgro PJSC’s Letter, 'Countervailing Duty Investigation of Phosphate Fertilizers from Russia: PhosAgro PJSC In Lieu-of Verification Questionnaire Response,' dated December 29, 2020.",
+        "Comment 1: Whether Commerce’s Rejection of PhosAgro’s Extension Request to Submit Case and Rebuttal Briefs Was Unreasonable",
+        "Commerce has found the following companies to be cross-owned with Phosphorite: Mineral and Chemical Company EuroChem, JSC; ... (footnote 6)"
+      ]
+    },
+    "source_narrative": {
+      "file_id": "059a22b860a438aa",
+      "target_company": "Eurochem",
+      "source_url": "https://public-inspection.federalregister.gov/2021-03010.pdf?1613137525",
+      "source_type": "government source",
+      "source_origin_summary": "U.S. Federal Register notice of final affirmative countervailing duty determination on phosphate fertilizers from Russia, issued by the Department of Commerce.",
+      "date_last_updated": "2021-02-12",
+      "relevant_country": "United States",
+      "source_text_summary": "The notice determines subsidy rates for two Russian producer groups: Industrial Group Phosphorite LLC (cross-owned with EuroChem entities) and Joint Stock Company Apatit (cross-owned with PhosAgro PJSC and others). PhosAgro PJSC is listed as a cross-owned entity with JSC Apatit and is referenced in a letter and a comment regarding case briefs."
+    },
+    "negative_or_cautionary_points": [
+      "PhosAgro PJSC and EuroChem are not shown to have any direct commercial dealings; they are merely co-respondents in the same CVD investigation, which does not constitute a trading relationship such as buyer-seller or contractual counterparty.",
+      "The structured extraction’s classification of the file as RELEVANT is based on the presence of EuroChem, not on a direct PhosAgro-EuroChem relationship.",
+      "The source does not establish that PhosAgro PJSC and EuroChem are parties to a dispute with each other; they are both responding to a U.S. government proceeding."
+    ]
+  },
+  {
+    "canonical_name": "Phosphorit",
+    "entity_name_raw": "Phosphorit",
+    "entity_type_guess": "company",
+    "classification": "same_as_target_company",
+    "connection_narrative": "The source text from Eurochem's official website lists Phosphorit under 'Production' as one of its own facilities: 'One of the leading producer of phosphate fertilizers and feed phosphates. Phosphorit is located in the Kingisepp industrial zone adjacent to our EuroChem Northwest ammonia plant.' The use of 'our' indicates that Phosphorit is owned or controlled by Eurochem and is not an external entity. In context, Phosphorit is presented as a production site within Eurochem's global operations, alongside other subsidiaries and plants. Therefore, Phosphorit is not a separate entity in a trading relationship with Eurochem; it is effectively a part of Eurochem itself.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "One of the leading producer of phosphate fertilizers and feed phosphates. Phosphorit is located in the Kingisepp industrial zone adjacent to our EuroChem Northwest ammonia plant."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "ed6819f39763f7d6",
+      "target_company": "Eurochem",
+      "source_url": "https://www.eurochemgroup.com/about-us/global-operations/",
+      "source_type": "official company website",
+      "source_origin_summary": "Eurochem's corporate overview page describing its global operations, including mining, production, logistics, markets, and R&D. It lists subsidiaries and facilities owned by Eurochem.",
+      "date_last_updated": "2025-11-14",
+      "relevant_country": "unknown",
+      "source_text_summary": "The page describes Eurochem's presence worldwide. Under 'Production', it lists several facilities including Phosphorit, referring to it with the possessive 'our', indicating it is an internal asset."
+    },
+    "negative_or_cautionary_points": [
+      "The source does not contain an explicit statement of legal ownership (e.g., 'subsidiary'), but the possessive 'our' and context strongly imply internal status.",
+      "The page is a self-published corporate overview, which may be promotional and not a legal document."
+    ]
+  },
+  {
+    "canonical_name": "PotashCorp",
+    "entity_name_raw": "PotashCorp",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "PotashCorp is mentioned in EuroChem's 2011 Annual Report solely as a competitor and in the context of industry capacity comparisons. It is referenced as the top potash producer by nutrient capacity (page 30) and as the leader in the overall nutrient capacity ranking among fertilizer peers (page 17). The report also notes PotashCorp's intention to increase its stake in Israel Chemicals Limited (page 19). There is no evidence of any trading relationship—such as contracts, payments, shipments, or joint ventures—between EuroChem and PotashCorp. The references are purely competitive and market-contextual.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Top five potash producers by nutrient capacity (K2O, MMT p.a., 2011) PotashCorp 8.0",
+        "Ranking by nutrient capacity MMT p.a. PotashCorp 13.2",
+        "PotashCorp seeks to raise its stake in Israel Chemicals Limited from 14% to 25%."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "cca41060c2e7cfbb",
+      "target_company": "Eurochem",
+      "source_url": "https://fs.moex.com/content/annualreports/977/2/eurochem-annual-report-2011-eng.pdf",
+      "source_type": "official company report",
+      "source_origin_summary": "EuroChem's 2011 Annual Report and Accounts, a corporate publication detailing the company's financial performance, strategy, and market environment.",
+      "date_last_updated": "2012-10-12",
+      "relevant_country": "Russia",
+      "source_text_summary": "The report contains market commentary and peer analysis where PotashCorp is listed as a leading competitor in potash and overall fertilizer capacity. A single sentence notes PotashCorp's move to increase its stake in ICL, an industry event. No commercial interaction between EuroChem and PotashCorp is described."
+    },
+    "negative_or_cautionary_points": [
+      "No evidence of any trading relationship between PotashCorp and EuroChem.",
+      "PotashCorp is only mentioned as a competitor in capacity rankings and as an industry player making an investment in ICL.",
+      "The source is a self-published corporate report, not necessarily verified by PotashCorp or third parties for the competitive statements."
+    ]
+  },
+  {
+    "canonical_name": "PricewaterhouseCoopers",
+    "entity_name_raw": "PricewaterhouseCoopers",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "PricewaterhouseCoopers (acting through ZAO PricewaterhouseCoopers Audit) is explicitly identified as EuroChem's external auditor in the company's 2011 Annual Report and Accounts. The Audit Committee holds discussions with PricewaterhouseCoopers as EuroChem's external auditors. This indicates a contractual relationship for professional audit services, which falls within the definition of a trading relationship (exchange of services for money). The source text directly supports this claim.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "The Committee holds discussions with PricewaterhouseCoopers, EuroChem’s external auditors.",
+        "ZAO PricewaterhouseCoopers Audit"
+      ]
+    },
+    "source_narrative": {
+      "file_id": "cca41060c2e7cfbb",
+      "target_company": "Eurochem",
+      "source_url": "https://fs.moex.com/content/annualreports/977/2/eurochem-annual-report-2011-eng.pdf",
+      "source_type": "official company website",
+      "source_origin_summary": "EuroChem's 2011 Annual Report and Accounts, an official corporate document detailing financial performance, strategy, and governance.",
+      "date_last_updated": "2012-10-12",
+      "relevant_country": "Russia",
+      "source_text_summary": "The annual report contains a corporate governance section describing the Audit Committee's interactions with PricewaterhouseCoopers as external auditors, and the independent auditor's report is provided by ZAO PricewaterhouseCoopers Audit."
+    },
+    "negative_or_cautionary_points": [
+      "The relationship is that of auditor and client, which is a professional service engagement rather than a supply chain or goods-trading relationship, though still within the definition of a trading relationship.",
+      "The information reflects the situation as of 2011; no current information is available from this source."
+    ]
+  },
+  {
+    "canonical_name": "ProTech Lab",
+    "entity_name_raw": "ProTech Lab",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "ProTech Lab is identified as EuroChem's corporate R&D center in the source text. The source states: 'ProTech Lab is EuroChem’s corporate R&D center. Our goal is to create innovative solutions that improve EuroChem’s business performance, safety, and sustainability across the entire value chain.' This indicates that ProTech Lab is an internal functional unit of EuroChem, not an external entity in a trading relationship. There is no evidence of a commercial exchange of goods, services, or money between ProTech Lab and EuroChem as separate entities, nor are they parties to a dispute. The structured extraction in INPUT B accurately captures this, noting that the file does not contain explicit trading relationships with external entities. Therefore, while ProTech Lab is connected to the subject matter of EuroChem's operations, it is not a trading counterparty.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "ProTech Lab is EuroChem’s corporate R&D center.",
+        "Our goal is to create innovative solutions that improve EuroChem’s business performance, safety, and sustainability across the entire value chain."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "ed6819f39763f7d6",
+      "target_company": "Eurochem",
+      "source_url": "https://www.eurochemgroup.com/about-us/global-operations/",
+      "source_type": "official company website",
+      "source_origin_summary": "Eurochem's official global operations page describing its mining, production, logistics, markets, and R&D, including a section on research and development that mentions ProTech Lab.",
+      "date_last_updated": "2025-11-14",
+      "relevant_country": "unknown",
+      "source_text_summary": "The page provides an overview of Eurochem's integrated operations. In the R&D section, it states that ProTech Lab is Eurochem's corporate R&D center, indicating it is an internal department or subsidiary dedicated to research and development for the company."
+    },
+    "negative_or_cautionary_points": [
+      "ProTech Lab is an internal corporate R&D center, not an external trading partner, so it does not represent a trading relationship.",
+      "The source does not provide any details regarding separate legal entity status, commercial agreements, or exchanges between ProTech Lab and Eurochem."
+    ]
+  },
+  {
+    "canonical_name": "SACE",
+    "entity_name_raw": "SACE",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "SACE is a direct counterparty to the Memorandum of Understanding (MoU) announced in the press release, alongside EuroChem and Maire Tecnimont. The MoU stipulates that SACE will evaluate the issuance of credit insurance policies in connection with EuroChem's construction projects for five ammonia-urea plants. The MoU was signed by SACE's Managing Director, Head of Export Credit, Teresa Saponara. This establishes a direct commercial relationship involving potential financial services (credit insurance) between SACE and EuroChem. The source supports that SACE is a contractual counterparty in the MoU, which falls under the definition of a 'similar commercial instrument'.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "EuroChem Group AG (“EuroChem”), Maire Tecnimont and SACE today jointly announce the signing of a Memorandum of Understanding (“MoU”) in relation to the construction of five ammonia-urea plants",
+        "SACE will evaluate issuance of credit insurance policies in connection with the Project",
+        "The MoU was signed by EuroChem CEO Dmitry Strezhnev, Maire Tecnimont Russia and Caspian Region Senior VP Gianni Bardazzi and SACE Managing Director, Head of Export Credit Teresa Saponara"
+      ]
+    },
+    "source_narrative": {
+      "file_id": "ed736bae435427ab",
+      "target_company": "Eurochem",
+      "source_url": "https://www.eurochemgroup.com/media-announcements/eurochem-maire-tecnimont-and-sace-sign-memorandum-of-understanding-for-the-construction-of-five-fertilizer-plants/",
+      "source_type": "official company website",
+      "source_origin_summary": "Press release published on EuroChem's website announcing the signing of a Memorandum of Understanding with Maire Tecnimont and SACE.",
+      "date_last_updated": "2015-04-10",
+      "relevant_country": "Italy",
+      "source_text_summary": "The press release details the MoU for the construction of five fertilizer plants in Russia, the US, and Kazakhstan. It names SACE as a party that will evaluate credit insurance for the projects, and includes quotes from executives."
+    },
+    "negative_or_cautionary_points": [
+      "The MoU is a preliminary agreement and does not constitute a binding commitment for credit insurance issuance; SACE's role is to 'evaluate' issuance.",
+      "The source is from 2015, and the current status of any subsequent agreements or insurance policies is unknown.",
+      "The press release is from EuroChem's perspective; it may not fully represent the scope of SACE's obligations or rights under the MoU."
+    ]
+  },
+  {
+    "canonical_name": "Sillamae Terminal",
+    "entity_name_raw": "Sillamae Terminal",
+    "entity_type_guess": "company",
+    "classification": "same_as_target_company",
+    "connection_narrative": "Sillamae Terminal is presented as an internal Eurochem transhipment facility, not an external trading counterparty. The source text states: 'Our transhipment operations in Sillamae, Estonia, on the Gulf of Finland, can handle liquid cargo, such as methanol, as well as dry fertilizer products.' The use of 'Our' indicates ownership by Eurochem, consistent with the page listing Eurochem's own logistics assets. No evidence suggests a trading relationship with an external entity; it is a self-owned operational node. The structured extract in INPUT B correctly identifies the claim but the context shows this is an in-house facility, not a commercial partner. No contractual, billing, shipment, or counterparty evidence is present. The terminal is simply part of Eurochem's global logistics infrastructure.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Our transhipment operations in Sillamae, Estonia, on the Gulf of Finland, can handle liquid cargo, such as methanol, as well as dry fertilizer products."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "ed6819f39763f7d6",
+      "target_company": "Eurochem",
+      "source_url": "https://www.eurochemgroup.com/about-us/global-operations/",
+      "source_type": "official company website",
+      "source_origin_summary": "Eurochem Group's corporate website page describing its global operations, including mining, production, logistics, markets, and R&D.",
+      "date_last_updated": "2025-11-14",
+      "relevant_country": "unknown",
+      "source_text_summary": "The source is a self-representation of Eurochem's worldwide assets and activities. Under the Logistics section, it lists Sillamae Terminal as one of its own transhipment operations in Estonia, handling liquid cargo and dry fertilizers."
+    },
+    "negative_or_cautionary_points": [
+      "The entity is an internal asset of Eurochem, not an external trading partner, so there is no external commercial relationship evident.",
+      "The source is a corporate self-description and does not provide independent verification of ownership or the exact legal entity status of the terminal.",
+      "No documents such as contracts, invoices, or shipping records were provided to confirm any trading activity."
+    ]
+  },
+  {
+    "canonical_name": "Singenta",
+    "entity_name_raw": "Singenta",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "The source text, a 2009 presentation by Andrey Savchuk of MCC Eurochem, states that in 2008 EuroChem cooperated with four leading pesticide companies, including Singenta, with a monetary value of 110.0 million RUR. The slide is titled 'Pesticides Distribution' and lists Singenta as one of the partners. This directly indicates a trading relationship in the form of distribution cooperation for pesticides, with a specified financial amount. The evidence is drawn from the company's own presentation, supporting a concrete commercial relationship. However, the exact nature of the cooperation (e.g., distribution agreement, purchase) is not detailed beyond the cooperation statement and value. The name 'Singenta' is used as-is from the source.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "In 2008 EuroChem cooperated with 4 leading companies: Singenta (110.0 mln RUR)"
+      ]
+    },
+    "source_narrative": {
+      "file_id": "fd81ee61de5134ae",
+      "target_company": "Eurochem",
+      "source_url": "https://www.fertilizer.org/wp-content/uploads/2023/01/2009_moscow_ag_savchuk_slides.pdf",
+      "source_type": "official company presentation",
+      "source_origin_summary": "Presentation slide deck by Andrey Savchuk of MCC Eurochem, detailing Eurochem's distribution development, including fertilizer sales and pesticide distribution partnerships. The presentation appears to have been given at a conference in Moscow in 2009.",
+      "date_last_updated": "2009",
+      "relevant_country": "Russia",
+      "source_text_summary": "The presentation includes a slide on pesticide distribution showing that in 2008 EuroChem cooperated with four companies, listing Singenta with a value of 110.0 million RUR, along with BASF, Bayer, and DuPont."
+    },
+    "negative_or_cautionary_points": [
+      "The spelling 'Singenta' may be a typographical error for 'Syngenta', but we treat the name as provided.",
+      "The relationship is reported as of 2008 and may no longer be current.",
+      "The document is a presentation slide, not a detailed contract, so the precise legal nature and terms of the cooperation are not specified.",
+      "The source is a PDF uploaded to fertilizer.org in 2023, but the original content is from 2009, limiting verification of its ongoing accuracy."
+    ]
+  },
+  {
+    "canonical_name": "Sinochem",
+    "entity_name_raw": "Sinochem",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "The source text explicitly states that EuroChem has forged long-standing relationships with Sinochem, identifying it as a major regional actor in Asia. This directly indicates a trading relationship, likely as a distributor, buyer, or partner in EuroChem's fertilizer business. The statement is made in the context of EuroChem's Asian partnerships and is attributed to company executives, providing reasonable evidence of an actual commercial connection.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "EuroChem has forged long-standing relationships with major regional actors such as Sinochem, Behn Meyer AgriCare and Agromate."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "2168491fa7c72f63",
+      "target_company": "Eurochem",
+      "source_url": "https://www.avalor.ch/wp-content/uploads/2019/03/2019-SCMP-Switzerland.pdf",
+      "source_type": "media article",
+      "source_origin_summary": "A sponsored business report published in the South China Morning Post, focusing on EuroChem's Asian operations and partnerships.",
+      "date_last_updated": "2019-03-15",
+      "relevant_country": "Switzerland",
+      "source_text_summary": "The article highlights EuroChem's growth in Asia, its premium fertilizer brands, and its partnerships. It explicitly mentions long-standing relationships with Sinochem, Behn Meyer AgriCare, and Agromate as key regional actors."
+    },
+    "negative_or_cautionary_points": [
+      "The source is a sponsored business report, which may contain promotional language and could lack independent verification.",
+      "The specific details of the trading relationship (e.g., contracts, volumes, financial terms) are not provided.",
+      "The report dates to 2019, and the current status of the relationship is not confirmed."
+    ]
+  }
+]

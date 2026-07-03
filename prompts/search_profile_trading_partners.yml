@@ -1,0 +1,110 @@
+
+profile:
+  name: trading_partners
+  version: 1
+  description: >
+    Identify commercial counterparties of a target entity and the transactions linking them.
+
+# ----------------------------------------------------------------------
+# 1. TARGET & FRAMING
+# ----------------------------------------------------------------------
+target_data:
+  target_name: Microsoft             # generic name, will be used for regex checks
+  target_type: company                  # can also be individual, relationship, event, claim, product, 
+                                        # ignored for the time being
+  target_aliases: M-soft, Майкрософт   
+  geography_scope: "2826"
+  
+# framing:
+#  time_scope: in the last three years       # search parameters
+#  geography_scope: whole world              # hardcoded for the time being in config 
+#  languages_scope: English, Russian, Arabic #
+
+# ----------------------------------------------------------------------
+# 2. SEARCH OBJECTIVE - define the thing to be found about the target.
+
+# types of objectives: 
+# - find objects for a subject (X trades what?)
+# - find subjects per object (who trades Z)
+# - find relationship between X and Z, both object and subject known
+# - boolean verification - confirm a fully known statement is true/false
+
+# objects can be: entities, assets, events, transactions, attributes, claims, documents, absence
+
+# ----------------------------------------------------------------------
+search_objective: >
+    Identify each entity that is in a trading relationship with the target entity, and characterize
+    each relationship with evidence.
+    An entity includes legal entity, an individual, a state or a state authority, a state owned company. 
+    A trading relationship is a business relationship between the entity and the target, related to the exchange of goods, services or money, OR the entity and the target being parties to the same dispute (litigation, arbitration).
+    
+    Examples of trading relationships: 
+      - trade negotiations              
+      - contract, memorandum, or similar commercial instrument between the entity and the target
+      - invoice / billing
+      - payment / remittance / bank transfer reference
+      - purchase order / sales order
+      - shipment / bill of lading / AWB / consignee / shipper
+      - customs / import / export record
+      
+    Examples of entities in trading relationship with the target entity:
+      - customers or buyers
+      - contract counterparties
+      - suppliers
+      - distributors
+      - logistics providers
+      - licensors / licensees
+      - counterparties in commercial disputes, tenders, or insolvency
+
+entity_extraction: >         # Form of the info extracted on each entity
+    Entity is each entity that is in a trading relationship with the target entity.
+    For each entity, identify:
+    - entity_name_raw: exact counterparty name as it appears (do not normalize).
+    - entity_type_guess: legal entity (company), individual (person), sovereign state or government authority (state), everything else (unknown)
+    - claim_substance: 1–3 sentence plain-English description of the transaction evidence (“TargetCompany shipped X to Y on date Z …”, contract entered between TargetCompany and company Z etc.).
+    - evidence_snippets: a non-null array of 1–3 short verbatim snippets (max ~40 words each) supporting claim_substance.
+
+entity_schema:         # json schema of the info extracted on each entity
+   {
+      "entity_name_raw": "",
+      "entity_type_guess": "company | person | state | unknown",
+      "claim_substance": "",
+      "evidence_snippets": ["", ""],
+    }
+    
+# ----------------------------------------------------------------------
+# 3. QUERY SUGGESTIONS - how queries are usually constructed (known dorks go here)
+# ----------------------------------------------------------------------
+
+query_suggestions: >
+    - query includes target_name or alias, one of the examples of entities in trading relationship with the target entity
+    - query includes target_name and one of the examples of trading relationship
+    - any other query that appears efficient based on the available information
+
+# ----------------------------------------------------------------------
+# 4. EXCLUDED AND PRIORITY SOURCES FILES (used in 04)
+# ----------------------------------------------------------------------
+
+excluded_files: >
+    - File originates from an online commercial transaction database (examples: eximpedia, importgenius, exportgenius, tradedatapro, volza.com, or similar shipment/import-export aggregators). This includes pages that look like: “Shipment records / Importer / Exporter / HS code / Bills of lading / manifests / trade data”.
+    - target_company appears only in a generic list with no transaction evidence (examples: competitor list, vendor list without deal details, exhibitor/attendee list, directory listing, forum user list, “top companies” list, “clients” list with no contract/shipment/invoice signals).
+
+excluded_urls: ["rocketreach", "alamy.com", "amazon", "eximpedia", "exportgenius", "Instagram", "shutterstock", "tendata.com", "signalhire", "tradeindata", "zoominfo"]
+
+priority_files: >
+    - File originates from the US EDGAR reporting system.
+
+# ----------------------------------------------------------------------
+# 5. RELATIONSHIP CLASSIFICATION (used in 06). Target-entity relationship classification rules. Names persist, explanations don't.
+# ----------------------------------------------------------------------
+relationship_classification: >
+    - same_as_target_company: use this where INPUT A is simply another rendering, alias, expanded name, or duplicate reference to the target company.
+    - direct_connection: Use this only where the source text supports a concrete commercial relationship involving the target company and another entity, such as: negotiations, contract, memorandum, invoice, billing, payment, remittance, bank transfer, purchase order, sales order, shipment, bill of  lading, AWB, container, consignee, shipper, delivery note, packing list, customs/import/export record, tender award, procurement contract.
+    - probable_connection: use this where a counterparty relationship is indicated but not fully explicit.
+    - context_reference: use this where the entity is connected to the broader subject matter but is not clearly shown as having a business relationship with the target company.
+    - geographic_jurisdiction_only: use this for countries, regions, free zones, markets, or state acronyms that are only the location, market, or jurisdiction of the activity, unless the source clearly shows the state or authority itself as an actual contracting or commercial actor.
+    - unclear: use this where the material is too ambiguous to classify safely. Also use this where the entity is mentioned only socially, rhetorically, incidentally, or as background.
+    
+    
+    
+    

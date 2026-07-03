@@ -1,0 +1,198 @@
+[
+  {
+    "canonical_name": "EuroChem Agro France",
+    "entity_name_raw": "EuroChem Agro France",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "The source is a High Court judgment concerning bonds issued for EuroChem NW2 and EU sanctions. Paragraph 17 states that EuroChem AG 'has several important subsidiaries in the EU, notably those relating to the plants in Belgium and in Lithuania, as well as a subsidiary incorporated in France ('EuroChem Agro France') and a subsidiary incorporated in Italy ('EuroChem Agro Italy').' The judgment also references a French DGT call for vigilance listing EuroChem Group AG and its subsidiary EuroChem Agro France as owned or controlled by sanctioned persons. This establishes that EuroChem Agro France is a subsidiary of EuroChem AG (the target company is Eurochem, i.e., the group). However, no trading relationship—such as a contract, payment, shipment, or dispute—is described between EuroChem Agro France and the target. The connection is purely an intra-group ownership link, which is outside the scope of a trading relationship per the search objective. The mention is incidental to the main issues of the case.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "It has several important subsidiaries in the EU, notably those relating to the plants in Belgium and in Lithuania, as well as a subsidiary incorporated in France ('EuroChem Agro France') and a subsidiary incorporated in Italy ('EuroChem Agro Italy').",
+        "Entities reported as owned or controlled ... EuroChem Group AG and its subsidiary EuroChem Agro France"
+      ]
+    },
+    "source_narrative": {
+      "file_id": "4c9da62ae8978974",
+      "target_company": "Eurochem",
+      "source_url": "https://www.judiciary.uk/wp-content/uploads/2025/07/CL-2022-000456-Final-Judgment.pdf",
+      "source_type": "legal judgment",
+      "source_origin_summary": "High Court of England and Wales judgment in a dispute over on-demand bonds issued by Societe Generale and ING in favor of EuroChem NW2, concerning EU sanctions and ownership/control of EuroChem entities.",
+      "date_last_updated": "2025-07-31",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The judgment mentions EuroChem Agro France as a subsidiary of EuroChem AG, part of the EuroChem group, and notes it was listed in a French DGT call for vigilance as owned or controlled by sanctioned persons. No trading relationship between EuroChem Agro France and the target is described."
+    },
+    "negative_or_cautionary_points": [
+      "EuroChem Agro France is only described as a subsidiary of EuroChem AG; no trading relationship (e.g., contract, invoice, payment, shipment) with the target is evidenced.",
+      "The mention is incidental to the main dispute and does not establish any commercial exchange or joint proceeding between the entity and the target."
+    ]
+  },
+  {
+    "canonical_name": "EuroChem Antwerpen",
+    "entity_name_raw": "EuroChem Antwerpen",
+    "entity_type_guess": "company",
+    "classification": "same_as_target_company",
+    "connection_narrative": "EuroChem Antwerpen is a production and logistics facility wholly owned and operated by Eurochem, as described on Eurochem's own global operations page. The source refers to it as 'our Antwerp facility' and lists it under both 'Production' and 'Logistics' sections. No external trading relationship is indicated; the entity is an integral part of Eurochem's internal operations. Therefore, EuroChem Antwerpen is not a distinct trading counterparty but rather an alias/rendering of a Eurochem asset.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Located in the heart of Europe, our Antwerp facility comprises NPK and AN/CAN units, and a nitrophosphoric acid plant, as well as multiple logistics assets.",
+        "Surrounded by the Scheldt and Scheldt-Rhine-Canal, EuroChem Antwerpen is equipped with its own jetties, providing infrastructure for fertilizer distribution and raw material procurement via the North Sea and the Rhine."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "ed6819f39763f7d6",
+      "target_company": "Eurochem",
+      "source_url": "https://www.eurochemgroup.com/about-us/global-operations/",
+      "source_type": "official company website",
+      "source_origin_summary": "Eurochem's corporate webpage describing its global operations, including mining, production, logistics, and markets.",
+      "date_last_updated": "2025-11-14",
+      "relevant_country": "unknown",
+      "source_text_summary": "The page details Eurochem's own facilities and operations worldwide. EuroChem Antwerpen is presented as a key production and logistics hub for the company, equipped with NPK and AN/CAN units, a nitrophosphoric acid plant, and its own jetties for distribution and raw material procurement."
+    },
+    "negative_or_cautionary_points": [
+      "No external trading relationship is identified; the entity is an internal Eurochem asset.",
+      "The source is a self-published corporate website, which provides limited evidentiary weight for external business relationships.",
+      "The structured extraction (INPUT B) treats this as a matched entity, but it is an internal facility, not a trading counterparty."
+    ]
+  },
+  {
+    "canonical_name": "EuroChem Capital Management",
+    "entity_name_raw": "EuroChem Capital Management Ltd",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "EuroChem Capital Management Ltd is identified in the source as a wholly-owned subsidiary of the EuroChem Group. The 2011 Annual Report states that treasury shares were transferred from LLC PG Phosphorit to this entity. This indicates an intra-group corporate transaction, but no evidence of a trading relationship (exchange of goods, services or money, or commercial disputes) between EuroChem Capital Management Ltd and the target company, Eurochem. The entity is connected to the broader group structure, but no direct business relationship is demonstrated.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "The treasury shares were transferred from LLC PG Phosphorit to the Group's wholly-owned subsidiary EuroChem Capital Management Ltd."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "cca41060c2e7cfbb",
+      "target_company": "Eurochem",
+      "source_url": "https://fs.moex.com/content/annualreports/977/2/eurochem-annual-report-2011-eng.pdf",
+      "source_type": "official company website",
+      "source_origin_summary": "EuroChem's 2011 Annual Report and Accounts, published on the MOEX filing system, containing financial statements and management discussions.",
+      "date_last_updated": "2012-10-12",
+      "relevant_country": "Russia",
+      "source_text_summary": "The annual report mentions EuroChem Capital Management Ltd in Note 14 (Equity) as the recipient of treasury shares transferred from another subsidiary. No trading activity is described."
+    },
+    "negative_or_cautionary_points": [
+      "The entity is merely a subsidiary holding treasury shares; no commercial exchange or trading relationship is evidenced.",
+      "The transfer of treasury shares is an internal corporate action, not a sale or provision of services.",
+      "The source text does not indicate any business dealings between EuroChem Capital Management Ltd and Eurochem beyond its status as a subsidiary."
+    ]
+  },
+  {
+    "canonical_name": "EuroChem Finance Designated Activity Company",
+    "entity_name_raw": "EuroChem Finance Designated Activity Company",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "EuroChem Finance Designated Activity Company is the issuer of USD 700m 5.5% notes due in 2024, which are guaranteed by EuroChem Group AG (the target company, referred to as 'Eurochem' in the structured extract). The source text states: 'The notes are issued by EuroChem Finance Designated Activity Company and guaranteed by … EuroChem Group AG'. This constitutes a direct commercial relationship through a guarantee agreement in connection with a bond issuance, where the target acts as guarantor for the entity's debt. The relationship is that of issuer and guarantor within the same financial instrument.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "The notes are issued by EuroChem Finance Designated Activity Company and guaranteed by Mineral and Chemical Company EuroChem, Joint Stock Company and EuroChem Group AG, with Citibank, N.A., London Branch as principal paying agent.",
+        "The update reported that the March 2022 interest payment to Noteholders had been suspended by Citibank pending completion of its internal compliance procedures."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "f3dc6d064ca14962",
+      "target_company": "Eurochem",
+      "source_url": "https://www.mondaq.com/insolvencybankruptcy/1229858/trade-alert-switzerland",
+      "source_type": "media article",
+      "source_origin_summary": "A legal article on Swiss insolvency and trade law published on Mondaq, containing a section on EuroChem Group AG's Eurobond interest payment.",
+      "date_last_updated": "2022-09-13",
+      "relevant_country": "Switzerland",
+      "source_text_summary": "The article discusses Swiss bankruptcy statistics and regulations, then covers notable transactions including EuroChem. The EuroChem section reports that the March 2022 interest payment on notes issued by EuroChem Finance Designated Activity Company was suspended by Citibank due to sanctions compliance checks, then released after confirmations that EuroChem Group was not subject to UK sanctions."
+    },
+    "negative_or_cautionary_points": [
+      "The source is a secondary news article summarizing a corporate update, not the original bond documentation or guarantee agreement.",
+      "The target company 'Eurochem' is ambiguous; the source identifies the guarantor as 'EuroChem Group AG', which is likely the intended target but the exact legal entity name may differ.",
+      "The relationship is intra-group (parent guarantee), which may affect its characterisation as an arm's-length trading relationship."
+    ]
+  },
+  {
+    "canonical_name": "EuroChem Group",
+    "entity_name_raw": "EuroChem Group AG",
+    "entity_type_guess": "company",
+    "classification": "probable_connection",
+    "connection_narrative": "EuroChem Group AG is the indirect owner of LLC EuroChem North-West-2 (EuroChem NW2) and the assignee of the proceeds of six on-demand bonds issued by Société Générale and ING in favor of EuroChem NW2 under a Deed of Assignment dated 23 December 2024. The relationship is evidenced by the assignment and by both entities being co-claimants in the same litigation against the banks (CL-2022-000456). The assignment constitutes a commercial instrument between EuroChem NW2 and EuroChem Group AG, but the connection to the target company 'Eurochem' is inferred from the group structure where EuroChem Group AG is the parent holding company of the wider EuroChem group. The source does not describe direct trading in goods or services between EuroChem Group AG and 'Eurochem' as a distinct counterparty, but the assignment and shared litigation establish a financial and legal relationship.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "EuroChem NW2 entered into a Deed of Assignment and Assumption by which it assigned the proceeds of the Bonds to EuroChem AG. (Paragraph 5)",
+        "EuroChem AG therefore is the indirect owner of EuroChem NW2. (Paragraph 14)",
+        "EuroChem AG is the direct or indirect owner of all the other EuroChem group companies. (Paragraph 16)",
+        "The Assignment that EuroChem NW2 and EuroChem AG entered into on 23 December 2024 was an assignment of the proceeds. (Paragraph 206)"
+      ]
+    },
+    "source_narrative": {
+      "file_id": "4c9da62ae8978974",
+      "target_company": "Eurochem",
+      "source_url": "https://www.judiciary.uk/wp-content/uploads/2025/07/CL-2022-000456-Final-Judgment.pdf",
+      "source_type": "legal judgment",
+      "source_origin_summary": "Approved judgment of the High Court of England and Wales, Commercial Court, in the case LLC EuroChem North-West-2 and another v Societe Generale S.A. and others, dated 31 July 2025.",
+      "date_last_updated": "2025-07-31",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The judgment addresses a dispute over whether six on-demand bonds issued by Société Générale and ING in favor of EuroChem NW2 are frozen under EU sanctions because of the ownership and control of the EuroChem group by sanctioned individuals Andrey and Aleksandra Melnichenko. EuroChem Group AG is the second claimant, having been assigned the bond proceeds in December 2024."
+    },
+    "negative_or_cautionary_points": [
+      "The relationship is not a traditional commercial trading relationship involving the exchange of goods, services, or money between independent parties; it is an intra-group financial arrangement and co-litigation.",
+      "The assignment is only of the bond 'proceeds,' not the bonds themselves, and its validity is contested by the banks.",
+      "The target company 'Eurochem' is not explicitly defined in the source as a separate legal entity; it appears to refer broadly to the EuroChem group, of which EuroChem Group AG is the parent holding company.",
+      "The source does not mention any direct contractual or trading activity between EuroChem Group AG and 'Eurochem' as a distinct entity.",
+      "The judgment’s primary focus is on sanctions and ownership/control, not on bilateral commercial dealings."
+    ]
+  },
+  {
+    "canonical_name": "EuroChem Group",
+    "entity_name_raw": "EuroChem Group S.E.",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "EuroChem Group S.E. is the immediate parent company of Eurochem, holding 90.86% of its shares as per the 2011 Annual Report. The source describes a share buyback transaction where Eurochem purchased 6,148,651 of its own ordinary shares from EuroChem Group S.E. This is an ownership and capital transaction, not a trading relationship involving the exchange of goods, services, or a commercial dispute. Consequently, the entity is classified as a context reference rather than a trading counterparty.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "EuroChem Group S.E. owns 90.86% of the Company.",
+        "the Group bought back from EuroChem Group S.E. 6,148,651 of its own ordinary shares."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "cca41060c2e7cfbb",
+      "target_company": "Eurochem",
+      "source_url": "https://fs.moex.com/content/annualreports/977/2/eurochem-annual-report-2011-eng.pdf",
+      "source_type": "annual report",
+      "source_origin_summary": "EuroChem Annual Report and Accounts 2011, posted on the Moscow Exchange (fs.moex.com).",
+      "date_last_updated": "2012-10-12",
+      "relevant_country": "Russia",
+      "source_text_summary": "The report's Note 1 (The EuroChem Group and its operations) discloses the ownership structure, stating that EuroChem Group S.E. owns 90.86% of Eurochem and that Eurochem bought back its own shares from EuroChem Group S.E. No trading relationship (goods/services) is indicated."
+    },
+    "negative_or_cautionary_points": [
+      "The entity is a parent/holding company, not a customer, supplier, or trading counterparty.",
+      "The share buyback is a capital transaction, not a trading transaction involving goods or services.",
+      "No evidence of any commercial exchange (e.g., contract, invoice, shipment) between the two entities."
+    ]
+  },
+  {
+    "canonical_name": "EuroChem North America",
+    "entity_name_raw": "EuroChem North America Corporation",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "EuroChem North America Corporation is the US subsidiary of EuroChem. Both are parties to the same trade dispute, specifically the US International Trade Commission (ITC) investigations into phosphate fertilizers from Russia, as evidenced by the post-hearing brief filed by EuroChem North America Corporation.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "letter from Jeremy Dutra of Squire Patton Boggs law firm addressed to Secretary Lisa Barton of the US International Trade Commission regarding the post-hearing brief of EuroChem North America Corporation in the investigations of phosphate fertilizers from Morocco and Russia.",
+        "EuroChem operates its Russian facilities near full capacity and has no plans to increase capacity."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "7729f0331a54c609",
+      "target_company": "Eurochem",
+      "source_url": "https://www.scribd.com/document/495700373/EuroChem-Posthearing-Brief-734353-1607213",
+      "source_type": "government source",
+      "source_origin_summary": "A legal brief filed with the US International Trade Commission in an antidumping/countervailing duty investigation.",
+      "date_last_updated": "2024-03-16",
+      "relevant_country": "US",
+      "source_text_summary": "The document is a post-hearing brief submitted by EuroChem North America Corporation arguing that phosphate fertilizer imports from Russia do not threaten material injury to the US industry."
+    },
+    "negative_or_cautionary_points": [
+      "The document is hosted on Scribd, not directly from the ITC's official website, though it appears to be a scanned copy of the original brief."
+    ]
+  }
+]

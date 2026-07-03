@@ -1,0 +1,293 @@
+[
+  {
+    "canonical_name": "Tecnimont S P A",
+    "entity_name_raw": "Tecnimont S.p.A.",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "Tecnimont S.p.A. is in a direct commercial relationship with EuroChem (via its subsidiary EuroChem Severo-Zapad-2 LLC). According to the source, EuroChem and Tecnimont signed a contract in 2020 for the design and construction of an ammonia and urea production plant in Kingisepp, Leningrad Region. The contract was terminated in 2022, leading to legal disputes including arbitration and court orders to freeze assets. The article states that EuroChem Severo-Zapad-2 requested Italian banks to freeze banking operations of Tecnimont and its Russian subsidiary, and a Russian arbitrazh court granted a freeze of up to RUB 9.5 billion. This constitutes a trading relationship (contract) and an ongoing commercial dispute. The source supports a direct, concrete connection; however, the contract was with the subsidiary, not the parent EuroChem directly, and the information is based on media reporting rather than primary legal documents.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "EuroChem and Tecnimont signed a contract for the design and construction of an ammonia and urea production plant in Kingisepp, Leningrad Region, in 2020.",
+        "EuroChem Severo-Zapad-2 LLC ... has asked Italian banks to freeze the banking operations of its former contractors on the project — the Italian company Tecnimont and its Russian subsidiary",
+        "a Russian arbitrazh (commercial) court granted EuroChem Severo-Zapad-2's request and froze the cash, future proceeds, movable and immovable property of Tecnimont and MT Russia LLC amounting to a total RUB 9.5 billion.",
+        "In August 2022, EuroChem Severo-Zapad-2 announced it was terminating the agreement, citing the contractors' refusal to fulfil their obligations."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "76569649e30416a0",
+      "target_company": "Eurochem",
+      "source_url": "https://alphabet.pro/en/news/eurochem-asks-italian-banks-to-freeze-banking-operations-of-tecnimont-and-its-russian-subsidiary",
+      "source_type": "media article",
+      "source_origin_summary": "News article published on alphabet.pro, reporting on a contract dispute between EuroChem and Tecnimont.",
+      "date_last_updated": "unknown",
+      "relevant_country": "Russia",
+      "source_text_summary": "The article describes how EuroChem's subsidiary requested Italian banks to freeze accounts of Tecnimont and its subsidiary over a terminated contract. It outlines the project, contract termination, legal proceedings, and asset freezes."
+    },
+    "negative_or_cautionary_points": [
+      "The source is a media article, not an official legal filing or court document, so evidentiary weight is limited.",
+      "The date of publication and last update are unknown, making it difficult to assess current status.",
+      "The contract was between Tecnimont and EuroChem Severo-Zapad-2 LLC, a subsidiary, not the parent EuroChem directly, though it is part of the EuroChem group.",
+      "The article references legal proceedings expected to be ongoing until at least 2026, indicating that outcomes are not final.",
+      "The URL includes 'alphabet.pro', which is a domain that may not be a primary news source; the reliability of the outlet is unclear."
+    ]
+  },
+  {
+    "canonical_name": "Tecnimont S P A",
+    "entity_name_raw": "Tecnimont S.p.A.",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "The source text (a legal article discussing English court sanctions cases) identifies Tecnimont S.p.A. as a contractor that was engaged by LLC EuroChem North-West-2 (a subsidiary of EuroChem Group) to construct a fertilizer plant in Kingisepp, Russia. Specifically, the text states: 'Tecnimont S.p.A. which, together with its Russian affiliate LLC MT Russia, was contracted by LLC EuroChem to construct the fertiliser plant, suspended its services under the relevant contracts...' This indicates a direct commercial relationship where Tecnimont S.p.A. acted as a construction contractor for a EuroChem entity. The suspension of services was due to sanctions concerns. While the target company is 'Eurochem' (EuroChem Group), the direct counterparty mentioned is LLC EuroChem (likely LLC EuroChem North-West-2). Tecnimont S.p.A. is therefore a direct contractual counterparty in a construction agreement, which falls under the search objective as a trading relationship involving a contract for services. The source text is a law firm article summarizing court proceedings, so it provides second-hand but credible evidence of the relationship. No direct contract details are provided. The article does not state whether Tecnimont S.p.A. has any ongoing or other relationships with EuroChem beyond this contract.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Tecnimont S.p.A. which, together with its Russian affiliate LLC MT Russia, was contracted by LLC EuroChem to construct the fertiliser plant, suspended its services under the relevant contracts on the basis that their performance would constitute a violation of, among others, Regulation 269.",
+        "The dispute related to six on demand bonds, governed by English law, that were issued by Société Générale and ING Bank in favour of LLC EuroChem North-West-2 for the construction of a fertilizer plant in Kingisepp, Russia."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "d682daf0d60b21c1",
+      "target_company": "Eurochem",
+      "source_url": "https://www.wfw.com/articles/sanctions-enforcement-trends-from-an-english-court-perspective/",
+      "source_type": "law firm article",
+      "source_origin_summary": "An article published by law firm WFW on their website, summarizing English court trends in sanctions enforcement, focusing on several cases including one involving EuroChem.",
+      "date_last_updated": "2026-06-30",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The article discusses the EuroChem case in which on-demand bonds were issued for a fertilizer plant construction. Tecnimont S.p.A. was contracted to build the plant and suspended services due to EU sanctions. The court examined ownership and control of EuroChem entities in relation to sanctions. The text explicitly states that Tecnimont was contracted by a EuroChem entity and suspended its services."
+    },
+    "negative_or_cautionary_points": [
+      "The source is a law firm article summarizing a court case, not a direct contract or primary business record. The exact contractual details (date, value, scope) are not provided.",
+      "The target company is 'Eurochem' (EuroChem Group), but the article specifically mentions 'LLC EuroChem North-West-2' and 'LLC EuroChem' as the counterparties. Tecnimont's counterparty may be a subsidiary, not the parent entity directly.",
+      "The article indicates services were suspended, so the relationship may have been disrupted or terminated, though the contract may remain in existence.",
+      "The evidence is from a secondary source; independent verification from court filings or company records would strengthen it."
+    ]
+  },
+  {
+    "canonical_name": "Tecnimont SpA and Anor",
+    "entity_name_raw": "Tecnimont SpA & Anor",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "The source text is a UK court judgment in LLC EuroChem North-West-2 v Tecnimont SpA & Anor. Eurochem (the target company) entered into three contracts with the Defendant (Tecnimont SpA & Anor) for the construction of a fertiliser plant. Disputes arose concerning performance, and Tecnimont commenced arbitration while Eurochem sought and obtained an anti-suit injunction. This establishes a direct commercial relationship: they are contract counterparties, and they are parties to a commercial dispute (arbitration and litigation over bond payments). The evidence clearly supports a trading relationship (contracts, dispute).",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Eurochem ... entered into three contracts (\"Contracts\") with the Defendant for the Plant's construction.",
+        "Disputes arose concerning performance of the Contracts, with Eurochem alleging valid termination.",
+        "The Defendants commenced arbitration on 15 August 2022 and sought emergency relief to restrain Eurochem from calling on the bonds."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "eff7e35ebc9d487a",
+      "target_company": "Eurochem",
+      "source_url": "https://www.casemine.com/judgement/uk/663e67b947417f327c940a80",
+      "source_type": "court judgment",
+      "source_origin_summary": "A UK High Court judgment (Commercial Court) regarding an anti-suit injunction in a dispute between Eurochem and Tecnimont SpA over construction contracts for a fertiliser plant.",
+      "date_last_updated": "2022-10-06",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The judgment details that Eurochem entered into three contracts with Tecnimont SpA for the construction of a plant. Disputes led to arbitration and an anti-suit injunction application by Eurochem to prevent Tecnimont from pursuing foreign proceedings regarding bond payments. The court continued the injunction."
+    },
+    "negative_or_cautionary_points": [
+      "The entity name includes '& Anor' (and another), indicating multiple defendants, but the main defendant is Tecnimont SpA; the other party is not specified in the input.",
+      "The source is a legal judgment, which provides reliable evidence of the relationship but does not detail the specifics of the contracts.",
+      "The trading relationship is inferred from the existence of contracts and disputes; the exact nature of goods/services is construction of a fertiliser plant, as stated."
+    ]
+  },
+  {
+    "canonical_name": "Transami Air Cargo",
+    "entity_name_raw": "Transami Air Cargo",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "Transami Air Cargo is explicitly designated as the delivery point for air shipments to EuroChem Antwerpen NV, as stated in EuroChem's standard conditions of purchase. The document specifies: 'Delivery by air: via Transami Air Cargo, Luchthaven Deurne, Freight Building, B-2100 Deurne, Airport Destination: Antwerp Belgium, delivery at the same address as delivery by truck.' This indicates that EuroChem has arranged for air deliveries to be routed through Transami Air Cargo, strongly suggesting a commercial logistics or freight-forwarding relationship. While the exact contractual details (e.g., whether Transami is a subcontractor, agent, or independent service provider) are not provided, the inclusion as a mandatory delivery intermediary in EuroChem's procurement terms supports a direct business connection. The evidence comes from an official company document, but it does not constitute a direct contract with Transami; it is an instruction to suppliers implying an existing arrangement with Transami Air Cargo.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Delivery by air: via Transami Air Cargo, Luchthaven Deurne, Freight Building, B-2100 Deurne, Airport Destination: Antwerp Belgium, delivery at the same address as delivery by truck."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "0f325b47749ad11e",
+      "target_company": "Eurochem",
+      "source_url": "https://www.eurochemgroup.com/wp-content/uploads/2019/06/BEANF-F-O1-0004-Rev-1-Conditions-of-purchase.pdf",
+      "source_type": "official company website",
+      "source_origin_summary": "Standard conditions of purchase for EuroChem Antwerpen NV, governing procurement of goods, materials, works, and services from suppliers. The document includes terms on tenders, orders, delivery, payment, warranties, liability, and dispute resolution. It lists specific delivery addresses for different transport modes.",
+      "date_last_updated": "2018-07-26",
+      "relevant_country": "Belgium",
+      "source_text_summary": "The document is a set of standard contractual terms issued by EuroChem Antwerpen NV. It specifies that for air deliveries, suppliers must route shipments via Transami Air Cargo at Deurne Airport, indicating that EuroChem uses Transami as a logistics partner for air freight."
+    },
+    "negative_or_cautionary_points": [
+      "The source is a conditions-of-purchase document, not a bilateral agreement with Transami; the relationship is inferred from a delivery instruction.",
+      "No details are provided about the contractual basis between EuroChem and Transami (e.g., whether a formal contract exists, or if Transami acts as an agent/freight forwarder).",
+      "The document is dated July 2018; the current status of the relationship is unknown and may have changed.",
+      "The mention is a single line within a larger document; it does not indicate whether Transami is an exclusive or ongoing partner."
+    ]
+  },
+  {
+    "canonical_name": "Transatlantica Commodities",
+    "entity_name_raw": "Transatlantica Commodities Pte Ltd",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "Transatlantica Commodities Pte Ltd (as Owners) and Eurochem Trading GmbH (as Charterers, part of the Eurochem group) were parties to a Contract of Affreightment dated 21 May 2020 for the carriage of fertiliser cargoes. The High Court judgment confirms that this contractual relationship existed and gave rise to a commercial dispute. Owners breached the contract by failing to nominate a vessel for the third shipment declared by Charterers, leading to Charterers chartering a substitute vessel and claiming damages. The tribunal awarded damages, and the court dismissed the appeal. This constitutes a direct trading relationship involving the exchange of services (shipping) and money (freight) under a formal commercial contract.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Between: TRANSATLANTICA COMMODITIES PTE LTD Appellant - and - EUROCHEM TRADING GMBH Respondent",
+        "The arbitration arose from a Contract of Affreightment dated 21 May 2020 for the carriage of cargoes of fertiliser from Sillamae, Estonia to ports in Brazil/North America during the period 15 May to 15 November 2020",
+        "Charterers claimed damages in relation to their third nomination, made on 25 September 2020. The claim succeeded in the sum of US$382,410 plus €4,036.80",
+        "We agree that the FRIEDRICH SCHULTE shipment was the third shipment under the COA... The Charterers were entitled to three voyages under the COA in accordance with their contractual declarations, and the Owners failed to perform the third voyage as originally declared"
+      ]
+    },
+    "source_narrative": {
+      "file_id": "f84e8529e5ed74f1",
+      "target_company": "Eurochem",
+      "source_url": "https://www.iclr.co.uk/document/2026005102/2026ewhc1494comm_TNA/html",
+      "source_type": "government source",
+      "source_origin_summary": "High Court judgment in an arbitration appeal under the Arbitration Act 1996, between Transatlantica Commodities Pte Ltd (Appellant/Owners) and Eurochem Trading GmbH (Respondent/Charterers).",
+      "date_last_updated": "2026-06-18",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The judgment dismisses the owners' appeal against an arbitration award. It details the contractual relationship, the contract of affreightment, and the breach by the owners. Transatlantica Commodities Pte Ltd is the shipowner and counterparty to Eurochem Trading GmbH (the target entity's trading arm)."
+    },
+    "negative_or_cautionary_points": [
+      "The target company is recorded as 'Eurochem', while the named party is 'Eurochem Trading GmbH'. It is likely the same corporate group, but the precise entity relationship is not explicitly stated.",
+      "The contract and dispute date from 2020; current trading status is not established.",
+      "The source is a judicial decision, which provides reliable evidence of the past contractual relationship but not of any ongoing business."
+    ]
+  },
+  {
+    "canonical_name": "U S International Trade Commission ITC",
+    "entity_name_raw": "U.S. International Trade Commission (ITC)",
+    "entity_type_guess": "state",
+    "classification": "direct_connection",
+    "connection_narrative": "The U.S. International Trade Commission (ITC) is a U.S. government agency that is a party to the countervailing duty (CVD) investigation involving Eurochem. The source text is a Federal Register notice of the U.S. Department of Commerce's final affirmative CVD determination on phosphate fertilizers from Russia. Eurochem (including cross-owned entities such as Industrial Group Phosphorite LLC and Joint Stock Company Apatit) is a respondent in the investigation. The ITC's role is to determine whether the domestic industry is materially injured or threatened with material injury by the imports under investigation. The source states: 'If the U.S. International Trade Commission (ITC) issues a final affirmative injury determination, we will issue a CVD order' and 'the ITC will determine, within 45 days, whether the domestic industry in the United States is materially injured or threatened with material injury.' This places the ITC and Eurochem as parties in the same trade dispute (the CVD investigation), fulfilling the search objective's definition of a trading relationship as 'the entity and the target being parties to the same dispute (litigation, arbitration).' The connection is direct and procedural, not commercial, but it is an established counterparty role in a formal trade remedy proceeding.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "If the U.S. International Trade Commission (ITC) issues a final affirmative injury determination, we will issue a CVD order",
+        "the ITC will determine, within 45 days, whether the domestic industry in the United States is materially injured or threatened with material injury",
+        "Commerce will notify the ITC of its final affirmative determination that countervailable subsidies are being provided to producers and exporters of phosphate fertilizers from Russia.",
+        "Industrial Group Phosphorite LLC 6 ... Joint Stock Company Apatit7 ... All Others ... We continue to calculate the all-others rate using a weighted average of the individual estimated subsidy rates calculated for the examined respondents using each company’s publicly-ranged data for the value of their exports to the United States of subject merchandise",
+        "Commerce has found the following companies to be cross-owned with Phosphorite: Mineral and Chemical Company EuroChem, JSC; NAK Azot, JSC; EuroChem Northwest, JSC; Joint Stock Company Kovdorksy GOK; EuroChem-Energo, LLC; EuroChem-Usolsky Potash Complex, LLC; EuroChem-BMU, LLC; JSC Nevinnomyssky Azot; and EuroChem Trading Rus, LLC."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "059a22b860a438aa",
+      "target_company": "Eurochem",
+      "source_url": "https://public-inspection.federalregister.gov/2021-03010.pdf?1613137525",
+      "source_type": "government source",
+      "source_origin_summary": "The source is a U.S. Federal Register notice from the Department of Commerce's International Trade Administration, announcing the final affirmative countervailing duty determination on phosphate fertilizers from the Russian Federation. It details the investigation, subsidy rates for Eurochem-related entities, and procedural steps including ITC notification.",
+      "date_last_updated": "2021-02-12",
+      "relevant_country": "United States",
+      "source_text_summary": "The notice confirms the Department of Commerce's finding of countervailable subsidies for phosphate fertilizers from Russia, setting subsidy rates for respondents including Industrial Group Phosphorite LLC (with cross-owned Eurochem entities) and Joint Stock Company Apatit. It explicitly mentions the U.S. International Trade Commission's forthcoming injury determination and the process for issuing a CVD order if the ITC's determination is affirmative."
+    },
+    "negative_or_cautionary_points": [
+      "The connection is regulatory/procedural rather than commercial; the ITC is not a trading partner but an investigative agency in a trade remedy dispute.",
+      "The source is a Commerce Department notice, not an ITC document; the ITC is referenced as the next step, so the direct interaction is pending the ITC's determination.",
+      "The ITC's injury determination is not yet made in this document; the connection is based on the procedural framework that makes Eurochem subject to the ITC's jurisdiction.",
+      "The document refers to 'Eurochem' primarily through its cross-owned entities; the exact corporate structure and naming may require additional verification."
+    ]
+  },
+  {
+    "canonical_name": "United States Office of Foreign Assets Control OFAC",
+    "entity_name_raw": "United States’ Office of Foreign Assets Control (OFAC)",
+    "entity_type_guess": "state",
+    "classification": "context_reference",
+    "connection_narrative": "The source text describes how OFAC issued public guidance stating that EuroChem Group AG is not considered blocked property under U.S. sanctions, which was cited by EuroChem in a UK court case to argue they were not controlled by a sanctioned individual. This constitutes a regulatory context connection rather than a direct trading relationship. There is no evidence of any commercial dealings, contracts, or disputes directly involving OFAC and EuroChem; OFAC is a U.S. government agency whose guidance was referenced in litigation between EuroChem and banks.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Supporting the company’s case, the United States’ Office of Foreign Assets Control (OFAC), the agency that administers and enforces sanctions in support of US objectives, issued public guidance stating that EuroChem Group AG is not considered blocked property because it is not majority-owned by listed individuals."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "93bd951945d65723",
+      "target_company": "Eurochem",
+      "source_url": "https://tradetreasurypayments.com/articles/the-e212-million-question-russia-sanctions-eurochem-and-the-bonds-that-banks-would-not-pay/",
+      "source_type": "media article",
+      "source_origin_summary": "Article from a trade finance website analyzing a landmark UK court case where EuroChem sued Société Générale and ING over unpaid on-demand bonds, discussing sanctions, ownership control, and place of performance.",
+      "date_last_updated": "2026-01-29",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The article references OFAC's public guidance that EuroChem Group AG was not considered blocked property, which was used by EuroChem in its argument that it was not controlled by sanctioned individuals."
+    },
+    "negative_or_cautionary_points": [
+      "The source is a secondary news article, not an official OFAC document or primary legal filing; the guidance is mentioned only in passing and not directly quoted.",
+      "No direct trading relationship or contractual link between OFAC and EuroChem is established; the connection is solely regulatory and involves OFAC's sanctions guidance cited in litigation.",
+      "OFAC is a state authority, and the search objective focuses on trading relationships; this mention is purely contextual."
+    ]
+  },
+  {
+    "canonical_name": "UralChem",
+    "entity_name_raw": "UralChem",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "UralChem is mentioned in EuroChem's 2011 Annual Report solely as part of industry market commentary. The source notes that in late 2011, \"SIBUR Holding agreed to sell … a 51% stake in Perm Mineral Fertilizers to UralChem\" and that \"a 51.2% share of its Perm plant went to UralChem.\" There is no indication of any business relationship—such as a contract, transaction, or dispute—between Eurochem and UralChem. The reference is contextual, describing a competitor's acquisition in the fertilizer sector. The structured extract (INPUT B) correctly flags the mention but does not establish a trading relationship between the two entities.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "SIBUR sells its Azot and Angarsk facilities to the Siberian Business Union and a 51% stake in Perm Mineral Fertilizers to UralChem.",
+        "Late in the year, Russia’s SIBUR Holding agreed to sell the Kemerovo and Angarsk fertilizer plants to the Siberian Business Union, while a 51.2% share of its Perm plant went to UralChem."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "cca41060c2e7cfbb",
+      "target_company": "Eurochem",
+      "source_url": "https://fs.moex.com/content/annualreports/977/2/eurochem-annual-report-2011-eng.pdf",
+      "source_type": "official company report",
+      "source_origin_summary": "EuroChem's 2011 Annual Report and Accounts, detailing financial performance, strategy, and market activities.",
+      "date_last_updated": "2012-10-12",
+      "relevant_country": "Russia",
+      "source_text_summary": "The annual report briefly references UralChem in sections discussing market developments and competitor activity, specifically noting it as the buyer of a stake in Perm Mineral Fertilizers from SIBUR. No direct interaction with Eurochem is described."
+    },
+    "negative_or_cautionary_points": [
+      "No evidence of any trading relationship or commercial interaction between Eurochem and UralChem.",
+      "The mention is purely contextual, within a market overview of industry consolidation.",
+      "The structured extract (INPUT B) correctly identifies the mention but may overstate its significance by suggesting a relationship; the source text confirms it is just a reference to a third-party transaction."
+    ]
+  },
+  {
+    "canonical_name": "Uralkali",
+    "entity_name_raw": "Uralkali",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "Uralkali is referenced in EuroChem's 2011 Annual Report as a competitor and peer in the fertilizer industry. The report notes Uralkali's merger with Silvinit and includes Uralkali in industry benchmarking charts (capacity rankings, financial comparisons). There is no indication of any trading relationship, such as supply, purchase, contract, or dispute, between EuroChem and Uralkali. The context is limited to market commentary and competitive landscape analysis.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Uralkali and Silvinit complete their merger.",
+        "Uralkali and Silvinit completed their merger in Russia and K+S finalised the acquisition of a majority stake in Potash One (Canada).",
+        "Ranking by nutrient capacity chart includes Uralkali among top potash producers."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "cca41060c2e7cfbb",
+      "target_company": "Eurochem",
+      "source_url": "https://fs.moex.com/content/annualreports/977/2/eurochem-annual-report-2011-eng.pdf",
+      "source_type": "official company website",
+      "source_origin_summary": "EuroChem's 2011 Annual Report and Accounts, a corporate publication detailing financial performance, strategy, and market environment.",
+      "date_last_updated": "2012-10-12",
+      "relevant_country": "Russia",
+      "source_text_summary": "The report mentions Uralkali briefly in sections discussing industry peers and market events, notably Uralkali's merger with Silvinit, and includes it in comparative financial charts. These references serve to contextualize EuroChem's competitive position, not to document any business dealings."
+    },
+    "negative_or_cautionary_points": [
+      "Uralkali is described only as a competitor; no contractual, transactional, or dispute relationship is suggested.",
+      "The source is a self-published annual report, so mentions are for benchmarking and market analysis, not evidence of a trading link.",
+      "The structured INPUT B claim correctly identifies Uralkali as a competitor but contains no substantive trading relationship claim."
+    ]
+  },
+  {
+    "canonical_name": "Vale",
+    "entity_name_raw": "Vale",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "Vale is mentioned in EuroChem's 2011 Annual Report as part of a market commentary timeline under 'Potash' for July 2011. The report states: 'Vale resumes its Rio Colorado potash project in Argentina.' This is a reference to a general industry development, with no indication of any trading relationship, commercial interaction, or contractual link between Vale and EuroChem. There is no evidence of negotiations, contracts, payments, or any other form of business relationship.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Vale resumes its Rio Colorado potash project in Argentina. The project aims to have 2.4 MMT of potash capacity by 2015."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "cca41060c2e7cfbb",
+      "target_company": "Eurochem",
+      "source_url": "https://fs.moex.com/content/annualreports/977/2/eurochem-annual-report-2011-eng.pdf",
+      "source_type": "other",
+      "source_origin_summary": "EuroChem's 2011 Annual Report and Accounts, published on the Moscow Exchange filing system, containing detailed information on financial performance, strategy, operations, and market commentary.",
+      "date_last_updated": "2012-10-12",
+      "relevant_country": "Russia",
+      "source_text_summary": "The report includes a section on market drivers with a timeline of key developments in the fertilizer industry, including a brief note about Vale's potash project in Argentina. The mention is solely informational and does not suggest any direct connection between Vale and EuroChem."
+    },
+    "negative_or_cautionary_points": [
+      "The mention of Vale is purely as an industry participant in market commentary; there is no evidence of a business relationship with EuroChem.",
+      "The source is an annual report, which typically provides a company's own perspective and may selectively include market developments.",
+      "Vale is a competitor in the potash sector, and the reference should not be interpreted as a trading relationship."
+    ]
+  }
+]

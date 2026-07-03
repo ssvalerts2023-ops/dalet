@@ -1,0 +1,161 @@
+[
+  {
+    "block_no": 1,
+    "total_blocks": 11,
+    "item_count": 10,
+    "canonical_names": [
+      "Achema",
+      "Acron",
+      "Advolis",
+      "Agrifos",
+      "Aleksandra Melnichenko",
+      "Andrey Melnichenko",
+      "Arkady Rotenberg",
+      "BASF",
+      "Beidahuang Group"
+    ]
+  },
+  {
+    "block_no": 2,
+    "total_blocks": 11,
+    "item_count": 10,
+    "canonical_names": [
+      "BenTrei",
+      "BPC Belarusian Potash Company",
+      "Canpotex",
+      "Cargill",
+      "Citigroup",
+      "Clark Bailey",
+      "Corrigo Fertilizers FZ",
+      "Dmitry Strezhnev",
+      "Eurasian Development Bank EDB"
+    ]
+  },
+  {
+    "block_no": 3,
+    "total_blocks": 11,
+    "item_count": 7,
+    "canonical_names": [
+      "EuroChem Agro France",
+      "EuroChem Antwerpen",
+      "EuroChem Capital Management",
+      "EuroChem Finance Designated Activity Company",
+      "EuroChem Group",
+      "EuroChem North America"
+    ]
+  },
+  {
+    "block_no": 4,
+    "total_blocks": 11,
+    "item_count": 10,
+    "canonical_names": [
+      "EuroChem North West 2",
+      "EuroChem Trading Middle East DMCC",
+      "EuroChem Trading RUS",
+      "Fertiberia",
+      "Fertilizantes Tocantins"
+    ]
+  },
+  {
+    "block_no": 5,
+    "total_blocks": 11,
+    "item_count": 10,
+    "canonical_names": [
+      "Fertilizers Europe",
+      "Government Appointed Administrator",
+      "Heilongjiang Beidahuang Farms",
+      "ICL",
+      "ING",
+      "ING Bank",
+      "Joint Stock Company Apatit JSC Apatit",
+      "K S Aktiengesellschaft",
+      "Lifosa",
+      "Linea"
+    ]
+  },
+  {
+    "block_no": 6,
+    "total_blocks": 11,
+    "item_count": 10,
+    "canonical_names": [
+      "Lineboro Trust",
+      "Linetrust PTC",
+      "LLC MT Russia",
+      "LLC Severneft Urengoy",
+      "Loesche",
+      "Loesche Automation",
+      "Loesche Gus",
+      "Maaden",
+      "Maire Tecnimont"
+    ]
+  },
+  {
+    "block_no": 7,
+    "total_blocks": 11,
+    "item_count": 10,
+    "canonical_names": [
+      "MCC EuroChem",
+      "MOPCO Agrium",
+      "Mr Melnichenko",
+      "MT Russia",
+      "Novomoskovskiy Azot",
+      "OJSC Nevinnomyssky Azot Nevinka Azot",
+      "Orascom",
+      "Otkritie FC Bank"
+    ]
+  },
+  {
+    "block_no": 8,
+    "total_blocks": 11,
+    "item_count": 10,
+    "canonical_names": [
+      "Phosagro",
+      "Phosphorit",
+      "PotashCorp",
+      "PricewaterhouseCoopers",
+      "ProTech Lab",
+      "SACE",
+      "Sillamae Terminal",
+      "Singenta",
+      "Sinochem"
+    ]
+  },
+  {
+    "block_no": 9,
+    "total_blocks": 11,
+    "item_count": 9,
+    "canonical_names": [
+      "Société Générale",
+      "Sorfert Algérie",
+      "Squire Patton Boggs",
+      "Tecnimont"
+    ]
+  },
+  {
+    "block_no": 10,
+    "total_blocks": 11,
+    "item_count": 10,
+    "canonical_names": [
+      "Tecnimont S P A",
+      "Tecnimont SpA and Anor",
+      "Transami Air Cargo",
+      "Transatlantica Commodities",
+      "U S International Trade Commission ITC",
+      "United States Office of Foreign Assets Control OFAC",
+      "UralChem",
+      "Uralkali",
+      "Vale"
+    ]
+  },
+  {
+    "block_no": 11,
+    "total_blocks": 11,
+    "item_count": 4,
+    "canonical_names": [
+      "VEB RF",
+      "VTB Bank",
+      "Zakłady Azotowe Anwil",
+      "Zakłady Azotowe Puławy"
+    ]
+  }
+]

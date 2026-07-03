@@ -1,0 +1,289 @@
+[
+  {
+    "canonical_name": "EuroChem North West 2",
+    "entity_name_raw": "EuroChem North-West-2",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "EuroChem North-West-2 is a subsidiary of the target company Eurochem. It entered into contracts with Tecnimont for a fertilizer plant project and is the named party in the Russian litigation and the London arbitration. Eurochem, as the parent, is described as terminating the contracts and attempting to enforce the Russian judgment in India. There is no evidence of a direct commercial relationship (e.g., contract, invoice, payment) between EuroChem North-West-2 and Eurochem; the connection is a corporate parent–subsidiary tie within the same group, both involved in the same transnational dispute.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "The transnational dispute between Russia’s EuroChem North-West-2 and Italy’s Tecnimont",
+        "Tecnimont (with its Russian subsidiary MT Russia) was engaged by EuroChem NW2 under several contracts.",
+        "EuroChem, disputing the justification, terminated the contracts and initiated proceedings in Russian courts.",
+        "EuroChem tries to enforce a Russian judgement in India, targeting Tecnimont’s assets"
+      ]
+    },
+    "source_narrative": {
+      "file_id": "e036d565903b6062",
+      "target_company": "Eurochem",
+      "source_url": "https://kdb.legal/en/cross-border-legal-tensions-russian-english-and-indian-court-decisions-in-the-eurochem-tecnimont-dispute/",
+      "source_type": "legal blog post",
+      "source_origin_summary": "A blog post from KDB Legal analyzing the multi-jurisdictional dispute between EuroChem and Tecnimont, covering Russian, English, and Indian court proceedings.",
+      "date_last_updated": "2026-02-13",
+      "relevant_country": "India",
+      "source_text_summary": "The text describes the background of the dispute, the Russian judgment in favor of EuroChem NW2, the English anti-suit orders, and the asset preservation proceedings in India. It consistently refers to EuroChem as the parent company pursuing enforcement, while EuroChem NW2 is the contracting subsidiary that obtained the Russian judgment."
+    },
+    "negative_or_cautionary_points": [
+      "The structured extract contains a garbled snippet ('EuroChem NW2 was engaged by EuroChem NW2 under several contracts') that is not supported by the original source; the source actually states Tecnimont was engaged by EuroChem NW2.",
+      "No direct trading relationship (e.g., contract, payment, or co-party status in litigation) between EuroChem North-West-2 and Eurochem is evidenced in the source material.",
+      "The relationship is inferred from the corporate group structure and the parent's enforcement actions, but such inference remains a contextual link rather than a documented commercial transaction."
+    ]
+  },
+  {
+    "canonical_name": "EuroChem North West 2",
+    "entity_name_raw": "Eurochem North-West-2",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "Eurochem North-West-2 (NW2) is mentioned in the source text as a Russian company that entered into a construction contract with Tecnimont SpA, not with the target company Eurochem. The source does not describe any trading relationship (e.g., contract, purchase, payment) between Eurochem and Eurochem North-West-2. The target company Eurochem is only indirectly referenced through its subsidiary Eurochem North-West-2, as noted in the parser notes. Therefore, the entity is connected contextually to Eurochem as a likely affiliate, but no direct business relationship between the two is evidenced.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "The claimants (Tecnimont) entered into a contract with a Russian company, Eurochem North-West-2 (NW2) for the construction of a urea and ammonia fertiliser plant in Kingisepp, Leningrad Region, Russia.",
+        "NW2 disputed Tecnimont’s claim and subsequently terminated the contracts for breach.",
+        "NW2 commenced two Russian court actions."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "e6e529c11ea33584",
+      "target_company": "Eurochem",
+      "source_url": "https://inquisitiveminds.bristows.com/post/102lye9/when-arbitration-is-undermined-abroad-the-commercial-courts-response-in-tecnimo",
+      "source_type": "legal commentary article",
+      "source_origin_summary": "Inquisitive Minds blog post analyzing the English Commercial Court case Tecnimont SpA v LLC Eurochem North-West 2.",
+      "date_last_updated": "2025",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The text summarizes a court decision enforcing arbitral orders against Eurochem North-West-2, a Russian subsidiary of Eurochem, in a dispute with Tecnimont over a construction contract affected by EU sanctions."
+    },
+    "negative_or_cautionary_points": [
+      "The source is a secondary legal commentary, not a primary corporate record.",
+      "The relationship between Eurochem and Eurochem North-West-2 is not explicitly described; it is inferred from the naming convention and parser notes.",
+      "No evidence of a trading relationship (e.g., supply contract, services agreement, payment flow) between Eurochem and Eurochem North-West-2 appears in the text.",
+      "The connection to the target company Eurochem is solely based on the indirect mention through its subsidiary."
+    ]
+  },
+  {
+    "canonical_name": "EuroChem North West 2",
+    "entity_name_raw": "EuroChem Northwest",
+    "entity_type_guess": "company",
+    "classification": "same_as_target_company",
+    "connection_narrative": "Source text explicitly refers to EuroChem Northwest as a facility of Eurochem, using the possessive 'our': 'our EuroChem Northwest facility'. This indicates that EuroChem Northwest is not an external trading counterparty but an internal production asset of the target company. There is no indication of a trading relationship between EuroChem Northwest as a separate entity and Eurochem; rather, it is presented as part of Eurochem's own operations. The structured extract correctly identifies it as a corporate facility owned by the target.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Launched in June 2019, our EuroChem Northwest facility has an annual production capacity of 1 MMT of ammonia. EuroChem Northwest-2 is currently under construction."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "ed6819f39763f7d6",
+      "target_company": "Eurochem",
+      "source_url": "https://www.eurochemgroup.com/about-us/global-operations/",
+      "source_type": "official company website",
+      "source_origin_summary": "Eurochem's official global operations page describing its mining, production, logistics, markets, and R&D, listing subsidiaries and facilities.",
+      "date_last_updated": "2025-11-14",
+      "relevant_country": "unknown",
+      "source_text_summary": "The page describes EuroChem Northwest as a production facility launched in June 2019 with 1 MMT annual ammonia capacity, and mentions EuroChem Northwest-2 under construction. It is presented as part of Eurochem's own operations."
+    },
+    "negative_or_cautionary_points": [
+      "EuroChem Northwest is an internal facility of Eurochem, not an external trading partner; no trading relationship is established.",
+      "The source is a corporate self-description, which may not reflect separate legal entity status, but even if a separate subsidiary, no commercial exchange is evidenced."
+    ]
+  },
+  {
+    "canonical_name": "EuroChem North West 2",
+    "entity_name_raw": "LLC EuroChem North-West-2",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "The entity LLC EuroChem North-West-2 appears in the source as a party to legal proceedings. The source text does not provide direct evidence of a trading relationship (exchange of goods, services, money, or a shared dispute) between this entity and Eurochem. The entity's name includes 'EuroChem', suggesting it is part of the same corporate group as the target company, Eurochem. The source mentions that the English court determined LLC EuroChem North-West-2 was controlled by Mr Melnichenko, but does not explicitly state it is a subsidiary of Eurochem. There is no information about any commercial transactions, contracts, or other trading activities between this entity and Eurochem. Therefore, the connection is contextual: the entity is involved in a matter that relates to the Eurochem group, but a direct trading relationship with the target is not established.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Tecnimont S.p.A. and MT Russia LLC recently obtained anti-suit relief from the English Court (Butcher J) to restrain LLC EuroChem North-West-2 from pursuing Russian proceedings commenced in breach of an English arbitration agreement.",
+        "LLC EuroChem North-West-2 commenced the Russian proceedings pursuant to Article 248 of the Russian Arbitration Procedural Code...",
+        "...following the English Court’s determination earlier this year that LLC EuroChem North-West-2 was controlled by Mr Melnichenko."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "b400b19d253c58a5",
+      "target_company": "Eurochem",
+      "source_url": "https://www.blackstonechambers.com/news/anti-suit-success-in-restraining-russian-proceedings-to-support-english-arbitration/",
+      "source_type": "media article",
+      "source_origin_summary": "News article from Blackstone Chambers, a UK barristers' chambers, reporting on a court decision granting anti-suit relief in a case involving LLC EuroChem North-West-2.",
+      "date_last_updated": "unknown",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The article describes how Tecnimont S.p.A. and MT Russia LLC obtained an anti-suit injunction from the English court to prevent LLC EuroChem North-West-2 from pursuing Russian proceedings that breached an arbitration agreement. The court had earlier determined that LLC EuroChem North-West-2 was controlled by Mr Melnichenko."
+    },
+    "negative_or_cautionary_points": [
+      "The source does not explicitly state that LLC EuroChem North-West-2 is a subsidiary of Eurochem; the connection is inferred from the entity name and the context of the article.",
+      "There is no evidence of a direct trading relationship (e.g., contracts, payments, shipments, or shared dispute) between LLC EuroChem North-West-2 and Eurochem.",
+      "Eurochem itself is not mentioned as a party to the legal proceedings; only its apparent affiliate is involved.",
+      "The article is a law firm news item, which may have promotional aspects and limited independent verification."
+    ]
+  },
+  {
+    "canonical_name": "EuroChem North West 2",
+    "entity_name_raw": "LLC Eurochem North-West-2",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "LLC Eurochem North-West-2 ('NW2') is a subsidiary within the Eurochem group. The source text identifies its immediate parent as MCC EuroChem JSC, making it part of the same corporate family as the target company 'Eurochem'. The source describes a commercial dispute between NW2 and third parties (Tecnimont S.P.A. and MTR) concerning EPC contracts for a fertiliser plant; NW2 engaged those third parties as contractors. However, the source provides no evidence of a direct trading relationship (e.g., contract, payment, supply) between NW2 and the target company Eurochem itself. The connection is corporate affiliation, not a counterparty trading relationship.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "The immediate parent company of NW2 is MCC EuroChem JSC, which has been referred to as ‘MCC’.",
+        "In June 2020, NW2 engaged the Claimants as EPC contractors to build a urea and ammonia fertiliser plant in Kingisepp, Leningrad Region, Russia.",
+        "NW2 disputed the validity of the Claimants' suspension of performance and on 4 August 2022 terminated the contracts on account of the Claimants' alleged breach of contract."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "c14558f2c5501afa",
+      "target_company": "Eurochem",
+      "source_url": "https://vlex.co.uk/vid/tecnimont-s-p-and-1098191619",
+      "source_type": "court judgment",
+      "source_origin_summary": "UK High Court (Commercial Court) judgment in proceedings between Tecnimont S.P.A. and LLC Eurochem North-West-2, concerning enforcement of arbitral orders relating to a dispute over EPC contracts for a fertiliser plant in Russia.",
+      "date_last_updated": "2025-12-04",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The judgment details an application by Tecnimont and MTR to enforce peremptory orders of a London-seated ICC tribunal against NW2. NW2, a subsidiary of MCC EuroChem JSC, had engaged the claimants as EPC contractors in 2020 and subsequently terminated the contracts, triggering arbitration and later Russian court proceedings. The target company Eurochem appears only indirectly through its subsidiary and parent entities; the judgment does not discuss any direct trading relationship between Eurochem and NW2."
+    },
+    "negative_or_cautionary_points": [
+      "The entity under review is a subsidiary of the target's group, not the target itself.",
+      "No direct trading relationship between the target company Eurochem and LLC Eurochem North-West-2 is established in the source; only corporate affiliation is shown.",
+      "The source concerns a dispute between the entity and third parties, not with Eurochem.",
+      "The target company name 'Eurochem' is not used consistently; it may refer to the broader group or to MCC EuroChem JSC, but the exact target entity is ambiguous."
+    ]
+  },
+  {
+    "canonical_name": "EuroChem Trading Middle East DMCC",
+    "entity_name_raw": "EuroChem Trading Middle East DMCC",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "EuroChem Trading Middle East DMCC is described in the judgment as one of two Dubai-based subsidiaries established when the EuroChem group relocated its trading and logistics operations from Switzerland to the UAE in late 2022 or early 2023. This places the entity within the EuroChem group structure, connected to the broader corporate restructuring, but the source does not describe a concrete commercial trading relationship (e.g., contract, invoice, payment, shipment) between this entity and the target entity, Eurochem. The reference is contextual, illustrating the group's adaptation to sanctions, rather than evidence of a direct business exchange.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Some time in late 2022 or early 2023, the EuroChem group trading and logistics operations were re-located from Switzerland to the UAE, through the establishment of two Dubai-based subsidiaries: EuroChem Trading Middle East DMCC and Corrigo Fertilizers FZ-LLC."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "4c9da62ae8978974",
+      "target_company": "Eurochem",
+      "source_url": "https://www.judiciary.uk/wp-content/uploads/2025/07/CL-2022-000456-Final-Judgment.pdf",
+      "source_type": "government source",
+      "source_origin_summary": "High Court of England and Wales (Commercial Court) judgment in a dispute over on-demand bonds issued by Societe Generale and ING in favor of EuroChem NW2, addressing EU sanctions and ownership/control issues.",
+      "date_last_updated": "2025-07-31",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The judgment mentions the EuroChem group's restructuring in late 2022/early 2023, including the establishment of EuroChem Trading Middle East DMCC as a Dubai-based trading subsidiary, as part of the group's response to sanctions. This is a passing reference within a detailed analysis of group structure."
+    },
+    "negative_or_cautionary_points": [
+      "The source is a legal judgment, not a commercial registry or trading record; the mention of the entity is incidental to the court's discussion of corporate restructuring.",
+      "No details of any specific trading agreement, contract, invoice, or transaction between EuroChem Trading Middle East DMCC and the target entity Eurochem are provided.",
+      "The entity's relationship to the target is inferred as a group subsidiary, which does not inherently constitute a trading relationship as defined by the search objective."
+    ]
+  },
+  {
+    "canonical_name": "EuroChem Trading RUS",
+    "entity_name_raw": "EuroChem Trading RUS",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "EuroChem Trading RUS is a related party of the EuroChem Group that is directly involved in the trading operations of the group. According to the CJEU judgment, the appellants (part of the EuroChem Group) 'sell UAN on the Russian market through EuroChem Trading RUS LLC' (paragraph 13). This establishes that EuroChem Trading RUS functions as a sales or distribution entity for the group's products domestically. Additionally, the judgment discusses adjustments under EU anti-dumping law where the Commission considered the SG&A expenses and profits of EuroChem Trading RUS in constructing export prices, indicating that EuroChem Trading RUS performs selling functions that are integral to the group's commercial activities. The relationship is thus a concrete commercial one involving the sale of goods through this entity.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "the appellants are part of the EuroChem Group and sell UAN on the Russian market through EuroChem Trading RUS LLC",
+        "the Commission had refused their request for an adjustment of the normal value to take account of the SG&A expenses and the profits of EuroChem Trading RUS",
+        "the SG&A expenses and profits of EU trading companies and of EuroChem Trading RUS, that are associated with the same selling functions"
+      ]
+    },
+    "source_narrative": {
+      "file_id": "46f67f8352eff3a2",
+      "target_company": "Eurochem",
+      "source_url": "https://infocuria.curia.europa.eu/tabs/redirect/juris/document/document.jsf?text=&docid=283547&pageIndex=0&doclang=en&mode=req&dir=&occ=first&part=1",
+      "source_type": "government source",
+      "source_origin_summary": "Judgment of the Court of Justice of the European Union in an appeal brought by two Russian companies (part of the EuroChem Group) against an EU anti-dumping duty on UAN imports. The judgment details the corporate structure and trading channels of the group.",
+      "date_last_updated": "2023-10-19",
+      "relevant_country": "European Union",
+      "source_text_summary": "The judgment confirms that EuroChem Trading RUS is used by the EuroChem Group for domestic sales of UAN in Russia and that its SG&A expenses and profits were considered in the anti-dumping investigation, evidencing its role in the group's trading activities."
+    },
+    "negative_or_cautionary_points": [
+      "The exact contractual nature of the relationship (e.g., agency, distribution, sale) is not specified; the judgment only describes the functional role.",
+      "The judgment does not provide direct evidence of a written contract or specific transaction records between Eurochem and EuroChem Trading RUS, but the commercial relationship is clearly stated."
+    ]
+  },
+  {
+    "canonical_name": "EuroChem Trading RUS",
+    "entity_name_raw": "EuroChem Trading USA Corp.",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "EuroChem Trading USA Corp. is a Florida-based trading company that is part of EuroChem's international sales network. The annual report states that it is responsible for North American sales of EuroChem's fertilizer products. This indicates a concrete commercial relationship where EuroChem Trading USA Corp. acts as the sales and trading arm for EuroChem in North America, handling the exchange of goods and services on behalf of the group. The entity is a subsidiary or affiliate that facilitates trading and distribution for the target company.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "a Florida-based trading company, EuroChem Trading USA Corp., responsible for North American sales",
+        "Our international network currently includes the Swiss-based trader EuroChem Trading GmbH, which is responsible for global sales outside the CIS and North America; a Florida-based trading company, EuroChem Trading USA Corp., responsible for North American sales; and EuroChem Comercio de Produtos Quimicos Ltda,..."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "cca41060c2e7cfbb",
+      "target_company": "Eurochem",
+      "source_url": "https://fs.moex.com/content/annualreports/977/2/eurochem-annual-report-2011-eng.pdf",
+      "source_type": "official company annual report",
+      "source_origin_summary": "EuroChem's 2011 Annual Report and Accounts, a corporate publication detailing the company's financial performance, strategy, and operations.",
+      "date_last_updated": "2012-10-12",
+      "relevant_country": "Russia",
+      "source_text_summary": "The annual report describes EuroChem's international sales network, including EuroChem Trading USA Corp. as the entity responsible for North American sales, indicating its role as the group's trading arm in that region."
+    },
+    "negative_or_cautionary_points": [
+      "The exact legal structure (e.g., whether it is a wholly-owned subsidiary or simply a related entity) is not explicitly stated in the snippet, but the context strongly suggests it is part of the EuroChem group.",
+      "The source does not detail specific contracts, invoices, or transactions; it only states the trading responsibility, which is sufficient for a direct commercial relationship."
+    ]
+  },
+  {
+    "canonical_name": "Fertiberia",
+    "entity_name_raw": "Fertiberia SA",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "Fertiberia SA is listed as a Community producer of ammonium nitrate in Council Regulation (EC) No 661/2008, an EU anti-dumping measure targeting imports from Russia, including those from Eurochem. The regulation identifies Fertiberia as part of the EU industry suffering injury from Eurochem's dumped exports. There is no evidence of any direct trading relationship, contractual link, or commercial exchange between Fertiberia and Eurochem; the connection exists solely within the context of the anti-dumping investigation where Eurochem is an exporting producer subject to duties and Fertiberia is a member of the petitioner industry.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Fertiberia SA (Madrid, Spain),"
+      ]
+    },
+    "source_narrative": {
+      "file_id": "de0f13a4371d63db",
+      "target_company": "Eurochem",
+      "source_url": "https://www.legislation.gov.uk/eur/2008/661/contents/data.html",
+      "source_type": "government source",
+      "source_origin_summary": "Council Regulation (EC) No 661/2008 imposing a definitive anti-dumping duty on imports of ammonium nitrate originating in Russia after an expiry review and a partial interim review, including findings on Eurochem's dumping practices.",
+      "date_last_updated": "2026-07-02",
+      "relevant_country": "Russia",
+      "source_text_summary": "The regulation names Fertiberia SA as one of 11 Community producers that together accounted for more than 75% of EU ammonium nitrate production during the investigation period, constituting the Community industry injured by dumped imports from Eurochem and other Russian producers."
+    },
+    "negative_or_cautionary_points": [
+      "The source is an anti-dumping regulation, not evidence of any commercial transaction or direct business relationship between Eurochem and Fertiberia.",
+      "Fertiberia is mentioned only as part of a list of EU producers; no interactions with Eurochem are described.",
+      "The proceeding is a trade remedy action, not a dispute between the two specific companies.",
+      "Any relationship is solely that of indirect competitors within the same investigation context, not a trading relationship."
+    ]
+  },
+  {
+    "canonical_name": "Fertilizantes Tocantins",
+    "entity_name_raw": "Fertilizantes Tocantins",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "EuroChem acquired Fertilizantes Tocantins in September 2016, establishing a direct trading relationship as acquirer and acquired entity. The press release confirms: 'The Group continued to work on the integration of Fertilizantes Tocantins following its acquisition in September 2016.' It also states that 'Tocantins ended the year strongly, with monthly record deliveries and solid financial results,' indicating ongoing commercial activity under EuroChem's ownership. The acquisition contributed to sales growth and EBITDA: 'BenTrei and Fertilizantes Tocantins had a positive contribution of $17 million to the Group’s annual EBITDA.' The source supports a concrete commercial relationship through acquisition, though precise legal or financial terms of the deal are not detailed.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "The Group continued to work on the integration of Fertilizantes Tocantins following its acquisition in September 2016.",
+        "Tocantins ended the year strongly, with monthly record deliveries and solid financial results, supporting market share growth across its core business regions.",
+        "BenTrei and Fertilizantes Tocantins had a positive contribution of $17 million to the Group’s annual EBITDA.",
+        "The acquisition and consolidation of distribution assets in the US and Brazil supported a 60% year-on-year growth in sales of third-party products..."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "a2105706af42d0a4",
+      "target_company": "Eurochem",
+      "source_url": "https://www.eurochemgroup.com/media-announcements/eurochem-group-ag-fourth-quarter-fy-2016-ifrs-results/",
+      "source_type": "official company website",
+      "source_origin_summary": "EuroChem Group AG's official press release announcing Q4/FY2016 IFRS financial results, published on the company's website.",
+      "date_last_updated": "2017-02-08",
+      "relevant_country": "Switzerland",
+      "source_text_summary": "The press release details EuroChem's financial performance, highlighting the acquisition and integration of Fertilizantes Tocantins in Brazil, which contributed to sales volumes and EBITDA growth. It provides direct evidence of the trading relationship through acquisition."
+    },
+    "negative_or_cautionary_points": [
+      "The press release is a corporate communication and may present a selectively positive view.",
+      "Exact financial terms of the acquisition are not disclosed.",
+      "The source is dated 2017; the current status of the relationship (e.g., whether Fertilizantes Tocantins still operates under that name) is unknown without more recent information.",
+      "The relationship is inferred solely from this official announcement; no independent verification is provided."
+    ]
+  }
+]

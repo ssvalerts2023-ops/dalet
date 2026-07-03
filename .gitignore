@@ -1,0 +1,35 @@
+serp_downloads/
+workflow.config.json
+prompts/01_search_queries_generation_prompt.rendered.txt
+prompts/04_file_level_extractions_prompt.rendered.txt
+prompts/06_relationship_findings_prompt.rendered.txt
+prompts/07_updated_background_report_prompt.rendered.txt
+
+# virtualenvs (regenerable from requirements.txt)
+.venv/
+.venv-*/
+
+# build / test caches
+__pycache__/
+.pytest_cache/
+.codex-pytest-run/
+.codex-tmp/
+pip-temp/
+
+# tooling artifacts
+.idea/
+gcm-diagnose.log
+*.tmp
+
+# large reference dumps not used by any code path
+locations_serp_google_*.csv
+languages_serp_google_*.csv
+
+# CSV backups written by pipeline stages
+*.bak.*.csv
+
+# Streamlit local secrets (never commit)
+.streamlit/secrets.toml
+
+# GUI per-run workspaces (created by gui/app.py)
+runs/

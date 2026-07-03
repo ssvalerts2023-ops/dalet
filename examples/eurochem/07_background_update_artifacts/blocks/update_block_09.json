@@ -1,0 +1,262 @@
+[
+  {
+    "canonical_name": "Société Générale",
+    "entity_name_raw": "Societe Generale",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "Societe Generale (referred to as SocGen) is a European bank that issued on-demand and performance bonds to EuroChem, a Russian entity, in support of an ammonia plant construction project. EuroChem brought a claim against Societe Generale in the English courts for non-payment of those bonds (LLC EuroChem v Societe Generale [2024] EWHC 1084 (Comm)). This constitutes a direct commercial relationship through the bond instruments and a litigation counterparty relationship.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "LLC EuroChem v Societe Generale [2024] EWHC 1084 (Comm) concerned the non-payment by European banks (SocGen and ING) of certain on-demand and performance bonds to EuroChem",
+        "EuroChem brought a claim against the defendant banks in the English courts in respect of the non-payment of the bonds."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "05247ece59274d50",
+      "target_company": "Eurochem",
+      "source_url": "https://www.traverssmith.com/knowledge/knowledge-container/eurochem-and-zephyrus-recent-cases-test-limits-of-exclusive-jurisdiction-clauses/",
+      "source_type": "legal article on law firm website",
+      "source_origin_summary": "Travers Smith knowledge article analyzing two High Court decisions on exclusive jurisdiction clauses, focusing on EuroChem v Societe Generale.",
+      "date_last_updated": "2024",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The source discusses a legal dispute where EuroChem claimed against Societe Generale for non-payment of on-demand and performance bonds. It describes the contractual framework and the court's jurisdictional ruling."
+    },
+    "negative_or_cautionary_points": [
+      "The source is a secondary legal analysis (law firm article), not a primary court document.",
+      "The specific details of the bonds (amounts, dates, underlying contracts) are not provided.",
+      "The article's main focus is jurisdictional law, not exhaustive commercial relationship details."
+    ]
+  },
+  {
+    "canonical_name": "Société Générale",
+    "entity_name_raw": "Société Générale",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "Société Générale entered into a direct financial trading relationship with EuroChem by issuing on-demand performance bonds to secure the obligations of Tecnimont, the contractor building a fertiliser plant for EuroChem's project company EuroChem North-West-2. The bonds, governed by English law, had a combined value exceeding €280 million and were issued before the imposition of EU sanctions on EuroChem's founder. After sanctions were in place, EuroChem demanded payment under the bonds, but Société Générale refused to pay, citing that payment would violate EU sanctions. This led to litigation in the English Commercial Court (EuroChem North-West-2 and EuroChem Group AG v Société Générale and ING), where the court ruled in favour of the banks on grounds of sanctions control and place of performance. The relationship is thus both a pre-existing contractual bond issuance and an adversarial litigation relationship arising from the dispute over payment. INPUT B accurately captures the bond issuance, payment demand, refusal, and litigation, all of which are supported by the source text in INPUT C.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "To secure Tecnimont’s performance, Société Générale and ING issued six on-demand bonds (governed by English law) with a combined value of just over €280 million.",
+        "EuroChem... demanded payment under the bonds. The banks declined to pay, arguing that any payment would be prohibited under EU sanctions because it would make funds available to a listed individual.",
+        "EuroChem sued in London, assigning the proceeds of the bonds to its Swiss holding company... The claim value was around €212 million.",
+        "The case (EuroChem North-West-2 and EuroChem Group AG v Société Générale and ING) is already being treated as a landmark on how sanctions rules interact with on-demand bonds..."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "93bd951945d65723",
+      "target_company": "Eurochem",
+      "source_url": "https://tradetreasurypayments.com/articles/the-e212-million-question-russia-sanctions-eurochem-and-the-bonds-that-banks-would-not-pay/",
+      "source_type": "media article",
+      "source_origin_summary": "An article from the trade finance publication Trade Treasury Payments analyzing a UK court case where EuroChem entities sued Société Générale and ING over unpaid on-demand performance bonds, focusing on sanctions, ownership and control, and place of performance.",
+      "date_last_updated": "2026-01-29",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The article details the background of the bonds issued by Société Générale and ING to secure Tecnimont's construction contract for EuroChem, the subsequent refusal to pay due to EU sanctions on EuroChem's founder, and the litigation outcome in the London Commercial Court. Société Générale is explicitly identified as one of the issuing banks and a defendant in the case."
+    },
+    "negative_or_cautionary_points": [
+      "The source is a journalistic analysis, not the original court judgment or bond contracts; exact legal terms are not quoted verbatim.",
+      "The current relationship is adversarial due to ongoing litigation and sanctions-related payment refusal.",
+      "The bond issuance was not a direct sale of goods to EuroChem but a financial instrument securing a third-party's performance, which is nonetheless a trading relationship.",
+      "The case is under appeal, so the legal status of the bonds may still evolve."
+    ]
+  },
+  {
+    "canonical_name": "Société Générale",
+    "entity_name_raw": "Société Générale",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "Société Générale is directly connected to EuroChem through its role as an issuer of on demand bonds in favor of EuroChem’s subsidiary, LLC EuroChem North-West-2. The source text states: ‘The dispute related to six on demand bonds, governed by English law, that were issued by Société Générale and ING Bank in favour of LLC EuroChem North-West-2 for the construction of a fertilizer plant in Kingisepp, Russia.’ Upon demands by EuroChem NW2, Société Générale refused payment, leading to litigation. This constitutes a direct commercial relationship (bond issuance) and a subsequent payment dispute, both of which are trading relationships as defined. The source is a legal article analyzing the EuroChem court case, providing substantive evidence of the bond issuance and refusal to pay.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "The dispute related to six on demand bonds, governed by English law, that were issued by Société Générale and ING Bank in favour of LLC EuroChem North-West-2 for the construction of a fertilizer plant in Kingisepp, Russia.",
+        "When EuroChem NW2 made demands under the respective bonds, Société Générale and ING Bank refused to comply, arguing that pursuant to the decision in Ralli Bros v Compania Naviera Sota y Aznar [1920] 2 KB 287, the on demand guarantees were not enforceable, as their performance was rendered illegal as a result of the designations of Mr and Mrs Melnichenko and Mr Rashevsky."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "d682daf0d60b21c1",
+      "target_company": "Eurochem",
+      "source_url": "https://www.wfw.com/articles/sanctions-enforcement-trends-from-an-english-court-perspective/",
+      "source_type": "legal article",
+      "source_origin_summary": "Article published by law firm Watson Farley & Williams (WFW) analyzing English court trends in sanctions enforcement, focusing on cases involving EuroChem, UniCredit, and others.",
+      "date_last_updated": "2026-06-30",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The article discusses a legal dispute where Société Générale issued on demand bonds to LLC EuroChem North-West-2, a EuroChem entity, for a fertilizer plant project. After the founders were sanctioned, the banks refused to pay, leading to litigation about the enforceability of the bonds under sanctions law."
+    },
+    "negative_or_cautionary_points": [
+      "The source is a secondary legal commentary, not primary court documents, so the summary of the relationship may not capture all legal nuances.",
+      "The direct contractual relationship was with LLC EuroChem North-West-2, a specific subsidiary, rather than the parent EuroChem itself, though the article treats the subsidiary as part of the EuroChem group.",
+      "The bond issuance and dispute are tied to sanctions designations of individuals associated with EuroChem, not necessarily to direct commercial dealings between Société Générale and EuroChem at the parent level.",
+      "The article’s focus is on legal principles rather than ongoing business relations; the bonds are the subject of litigation rather than active trade."
+    ]
+  },
+  {
+    "canonical_name": "Société Générale",
+    "entity_name_raw": "Société Générale S.A.",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "Société Générale S.A. (SocGen) issued five on-demand bonds in favor of LLC EuroChem North-West-2 (EuroChem NW2), a subsidiary of Eurochem. The bonds were issued in 2020 and 2021 as part of a construction project for a fertilizer plant. EuroChem NW2 made demands on the bonds in August 2022, which SocGen rejected, citing EU sanctions. The dispute over payment led to litigation before the English High Court (case CL-2022-000456). The relationship is that of issuer and beneficiary of financial instruments (performance bonds), which constitutes a direct trading relationship, coupled with a current commercial dispute.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "This judgment is concerned with six on-demand bonds (“the Bonds”), each governed by English law, issued by the First to Third Defendants (“SocGen”) and the Fourth to Fifth Defendants (“ING”) (together “the Banks”), in favour of the First Claimant (“EuroChem NW2”) as beneficiary.",
+        "The total value of the Bonds was over €280 million.  They were issued on various dates in 2020 and 2021, in connection with the construction for EuroChem NW2 of a major fertiliser plant in Kingisepp, Russia.",
+        "EuroChem NW2 made demands under the Bonds on various dates in August 2022.  The Banks have declined to pay, on the basis that to do so would be illegal because of the EU sanctions.",
+        "The SocGen rejections all stated: “…  we  are  unable  to  honour  the  claim  due  to  the  presence  of  international  sanctions  directly  impacting  the  transaction.    Paying under the above-mentioned claim will indeed constitute a breach of these international sanctions.”"
+      ]
+    },
+    "source_narrative": {
+      "file_id": "4c9da62ae8978974",
+      "target_company": "Eurochem",
+      "source_url": "https://www.judiciary.uk/wp-content/uploads/2025/07/CL-2022-000456-Final-Judgment.pdf",
+      "source_type": "legal judgment",
+      "source_origin_summary": "This is a judgment from the High Court of England and Wales (Commercial Court) in a dispute over on-demand bonds issued by Societe Generale and ING in favor of EuroChem NW2, a subsidiary of Eurochem.",
+      "date_last_updated": "2025-07-31",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The judgment describes the issuance of the bonds, the demands for payment by EuroChem NW2, the rejection of those demands by the banks due to EU sanctions, and the subsequent legal arguments regarding whether the bonds are frozen under Regulation 269. The bonds were issued in connection with a construction contract between EuroChem NW2 and Tecnimont."
+    },
+    "negative_or_cautionary_points": [
+      "The relationship is directly with EuroChem NW2, a subsidiary, not the parent Eurochem Group AG, though the subsidiary is part of the Eurochem group.",
+      "The bonds were procured by Tecnimont as part of the underlying contract, so the primary commercial relationship is between EuroChem NW2 and the issuing banks.",
+      "The source is a court judgment, which is authoritative for the facts stated, but the underlying contractual documents are not provided."
+    ]
+  },
+  {
+    "canonical_name": "Sorfert Algérie",
+    "entity_name_raw": "Sorfert Algérie",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "Sorfert Algérie is mentioned in EuroChem's 2011 Annual Report in the context of global nitrogen market developments. The report lists Sorfert – OCI project as a new ammonia/urea capacity expected to come online in Algeria, noting a delay from August 2011 to early 2012. No direct commercial or trading relationship between EuroChem and Sorfert Algérie is indicated. The reference is solely within EuroChem's analysis of competitive supply changes in the nitrogen fertilizer industry.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Sorfert – OCI project (Algeria – 1.2 MMT granulated urea; 1.45 MMT ammonia), was initially expected in August 2011 but was delayed to early 2012."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "cca41060c2e7cfbb",
+      "target_company": "Eurochem",
+      "source_url": "https://fs.moex.com/content/annualreports/977/2/eurochem-annual-report-2011-eng.pdf",
+      "source_type": "official company website",
+      "source_origin_summary": "EuroChem's 2011 Annual Report and Accounts, a corporate publication detailing the company's financial performance, strategy, and market environment.",
+      "date_last_updated": "2012-10-12",
+      "relevant_country": "Russia",
+      "source_text_summary": "The annual report includes a market review section where Sorfert Algérie is referenced as a new nitrogen fertilizer production project in Algeria, part of a discussion on global supply additions that could impact the competitive landscape."
+    },
+    "negative_or_cautionary_points": [
+      "Sorfert Algérie is mentioned only as a competitor's project in the industry context, not as a trading counterparty.",
+      "The source is a self-issued corporate annual report, which provides a company's own market commentary rather than independent verification.",
+      "No contractual, transactional, or financial relationship between EuroChem and Sorfert Algérie is evidenced or implied."
+    ]
+  },
+  {
+    "canonical_name": "Squire Patton Boggs",
+    "entity_name_raw": "Squire Patton Boggs",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "Squire Patton Boggs is a law firm that provided legal representation to EuroChem in a trade dispute before the US International Trade Commission. The source is a letter from Jeremy Dutra of Squire Patton Boggs to the Commission, explicitly filing a post-hearing brief on behalf of EuroChem North America Corporation. This directly supports an attorney–client relationship, which is a commercial service relationship. The letter is evidence that Squire Patton Boggs acted as legal counsel for EuroChem in this matter. However, the source does not contain the specific terms of the engagement (e.g., contract, fees). The relationship is classified as direct because the source shows concrete action as legal representative.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "The document is a letter from Jeremy Dutra of Squire Patton Boggs law firm addressed to Secretary Lisa Barton of the US International Trade Commission regarding the post-hearing brief of EuroChem North America Corporation in the investigations of phosphate fertilizers from Morocco and Russia.",
+        "The brief argues that the US phosphate fertilizer industry is not threatened with material injury by imports from Russia. EuroChem operates its Russian facilities near full capacity and has no plans to increase capacity."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "7729f0331a54c609",
+      "target_company": "Eurochem",
+      "source_url": "https://www.scribd.com/document/495700373/EuroChem-Posthearing-Brief-734353-1607213",
+      "source_type": "legal filing",
+      "source_origin_summary": "A letter from Squire Patton Boggs to the US International Trade Commission, submitting a post-hearing brief on behalf of EuroChem North America Corporation.",
+      "date_last_updated": "2024-03-16",
+      "relevant_country": "US",
+      "source_text_summary": "The letter, signed by an attorney at Squire Patton Boggs, presents arguments that EuroChem's imports of phosphate fertilizers from Russia do not threaten the US industry. It indicates Squire Patton Boggs' role as legal counsel for EuroChem in the investigation."
+    },
+    "negative_or_cautionary_points": [
+      "The source is a Scribd upload, not directly from the US ITC or the law firm's official channels, though the letter itself appears genuine.",
+      "The engagement terms between Squire Patton Boggs and EuroChem are not detailed; the relationship is inferred from the representative action.",
+      "The date in the source narrative is the document's upload date to Scribd, not necessarily the date of the legal filing."
+    ]
+  },
+  {
+    "canonical_name": "Tecnimont",
+    "entity_name_raw": "Tecnimont",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "The source text (a news article reporting on a UK Court of Appeal ruling) states that 'The dispute arises out of construction contracts between NW2 and the Italian engineering company Tecnimont.' NW2 (EuroChem North West 2) is a subsidiary of the target company Eurochem. Tecnimont suspended performance in 2022 due to EU sanctions on NW2's ultimate owner, and NW2 terminated the contracts. Tecnimont then commenced arbitration in London. This establishes a direct commercial relationship: Tecnimont was a contractor under construction contracts with a Eurochem subsidiary, and the parties are now in arbitration. The relationship is a trading relationship (construction contracts and resulting dispute).",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "The dispute arises out of construction contracts between NW2 and the Italian engineering company Tecnimont.",
+        "Tecnimont suspended performance of the construction contracts, taking the position that EU sanctions prevented it from continuing to perform.",
+        "NW2 subsequently terminated the contracts.",
+        "Tecnimont commenced arbitration proceedings in London pursuant to the arbitration agreements in the contracts."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "1bc5be4eff9e2f06",
+      "target_company": "Eurochem",
+      "source_url": "https://ferbrachefarrell.com/news/eurochem-tecnimont-court-of-appeal-rules-on-attempts-to-frustrate-sanctions/",
+      "source_type": "news article (law firm website)",
+      "source_origin_summary": "A news article published on the website of law firm Ferbrache Farrell, reporting on a UK Court of Appeal decision in a case between EuroChem North West 2 and Tecnimont.",
+      "date_last_updated": "2026-01-16",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The article describes a legal dispute arising from construction contracts between EuroChem North West 2 (a subsidiary of Eurochem) and Tecnimont. Tecnimont suspended work citing EU sanctions, NW2 terminated and started Russian court proceedings, while Tecnimont obtained an anti-suit injunction from a London arbitral tribunal, upheld by the English courts."
+    },
+    "negative_or_cautionary_points": [
+      "The direct contractual counterparty is EuroChem North West 2 (NW2), a subsidiary, rather than Eurochem itself, though NW2 is clearly part of the Eurochem group.",
+      "The source is a law firm's news article summarizing court proceedings, not a primary source such as the contract or arbitration award.",
+      "The article focuses on the legal dispute and sanctions context, so the exact nature and terms of the construction contracts are not detailed."
+    ]
+  },
+  {
+    "canonical_name": "Tecnimont",
+    "entity_name_raw": "Tecnimont",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "The source text states that EuroChem North-West-2, a Russian project company of Eurochem, hired Italian contractor Tecnimont to build a fertiliser plant in Kingisepp. This establishes a direct contractual trading relationship for construction services. Tecnimont subsequently suspended work, leading EuroChem to treat it as a default. The source does not provide the contract details, but the existence of a commercial agreement is clearly stated. The relationship is further evidenced by the performance bonds issued to secure Tecnimont's obligations, indicating a formal engagement.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "EuroChem North-West-2, a Russian project company, hired Italian contractor Tecnimont to build a large fertiliser plant in Kingisepp",
+        "Tecnimont suspended work, which EuroChem treated as a default"
+      ]
+    },
+    "source_narrative": {
+      "file_id": "93bd951945d65723",
+      "target_company": "Eurochem",
+      "source_url": "https://tradetreasurypayments.com/articles/the-e212-million-question-russia-sanctions-eurochem-and-the-bonds-that-banks-would-not-pay/",
+      "source_type": "media article",
+      "source_origin_summary": "Article from Trade Treasury Payments analyzing a UK court case (EuroChem North-West-2 and EuroChem Group AG v Société Générale and ING) concerning unpaid on-demand bonds related to a fertiliser plant construction contract.",
+      "date_last_updated": "2026-01-29",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The article discusses a €212 million court case where EuroChem entities sued two banks for payment under on-demand bonds that secured the performance of Italian contractor Tecnimont. The court ruled the bonds unenforceable due to sanctions, leaving EuroChem exposed to the risk of Tecnimont's default."
+    },
+    "negative_or_cautionary_points": [
+      "The source is a secondary trade finance article, not a primary contract document; the exact nature and terms of the hiring are not provided.",
+      "The relationship is reported in the context of litigation, which may emphasize certain aspects while omitting others.",
+      "EuroChem North-West-2 is a project company of Eurochem, but the direct counterparty to Tecnimont is the project company, not necessarily the parent group itself, though the source treats them as related."
+    ]
+  },
+  {
+    "canonical_name": "Tecnimont",
+    "entity_name_raw": "Tecnimont SpA",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "The source text describes a legal case involving Tecnimont SpA and a company named Eurochem North-West-2 (NW2), which is likely a subsidiary of the target company Eurochem, based on the naming convention. Tecnimont entered into a construction contract with NW2, and the dispute led to arbitration and litigation. However, the source does not make any explicit mention of the target company Eurochem itself, nor does it provide evidence of a direct commercial relationship between Tecnimont and Eurochem. The connection exists only in the context that the counterparty's name includes 'Eurochem', suggesting a corporate affiliation, but this is not confirmed by the source. Thus, Tecnimont's relationship with the target entity is indirect and contextual, rather than a documented trading relationship with Eurochem.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "The claimants (Tecnimont) entered into a contract with a Russian company, Eurochem North-West-2 (NW2) for the construction of a urea and ammonia fertiliser plant in Kingisepp, Leningrad Region, Russia.",
+        "The contract provided that any disputes between the parties were to be referred to London arbitration under the ICC Arbitration Rules.",
+        "The claimants commenced an ICC arbitration shortly thereafter, and in response NW2 commenced two Russian court actions."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "e6e529c11ea33584",
+      "target_company": "Eurochem",
+      "source_url": "https://inquisitiveminds.bristows.com/post/102lye9/when-arbitration-is-undermined-abroad-the-commercial-courts-response-in-tecnimo",
+      "source_type": "legal commentary / blog post",
+      "source_origin_summary": "A blog post on the Bristows law firm's 'Inquisitive Minds' site analyzing a 2025 English Commercial Court decision in Tecnimont SpA v LLC Eurochem North-West 2. It provides a detailed summary and legal commentary on the court's application of anti-suit relief to enforce arbitration orders.",
+      "date_last_updated": "2025",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The article discusses the contractual dispute between Tecnimont SpA and Eurochem North-West-2 over a fertiliser plant construction project, and the subsequent arbitration and court proceedings. It focuses on the enforcement of peremptory orders and the interplay of EU sanctions. The target company Eurochem is not directly mentioned; the counterparty is referred to only as Eurochem North-West-2."
+    },
+    "negative_or_cautionary_points": [
+      "The source text does not mention the target company Eurochem directly; it only references Eurochem North-West-2.",
+      "The structured extract presumes NW2 is a subsidiary of Eurochem, but this is not explicitly stated in the source, making the parent-subsidiary relationship unverified.",
+      "The evident trading relationship (construction contract) is between Tecnimont and NW2, not between Tecnimont and Eurochem. Any connection to Eurochem is inferred and indirect."
+    ]
+  }
+]

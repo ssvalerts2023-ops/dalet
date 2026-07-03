@@ -1,0 +1,274 @@
+[
+  {
+    "canonical_name": "BenTrei",
+    "entity_name_raw": "BenTrei",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "BenTrei is a distribution company that EuroChem acquired and consolidated, as reported in the 2016 financial results press release. The acquisition supported a 60% year-on-year growth in sales of third-party products, and BenTrei contributed $17 million to EuroChem's annual EBITDA. The press release also details BenTrei's operational expansion in the US, including new sales outlets and warehousing capacity. This indicates a direct commercial relationship as an acquired entity fully integrated into EuroChem's distribution network.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "The acquisition and consolidation of distribution assets in the US and Brazil supported a 60% year-on-year growth in sales of third-party products",
+        "BenTrei and Fertilizantes Tocantins had a positive contribution of $17 million to the Group’s annual EBITDA.",
+        "In the US, BenTrei expanded its feed product distribution capabilities on the East Coast with the opening of new sales outlets in Savannah, Georgia, and Richmond, Virginia. Additional warehousing capacity was opened in Oklahoma and Minnesota."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "a2105706af42d0a4",
+      "target_company": "Eurochem",
+      "source_url": "https://www.eurochemgroup.com/media-announcements/eurochem-group-ag-fourth-quarter-fy-2016-ifrs-results/",
+      "source_type": "official company website",
+      "source_origin_summary": "Official press release from EuroChem Group AG announcing Q4/FY2016 IFRS financial results, including operational and divisional updates.",
+      "date_last_updated": "2017-02-08",
+      "relevant_country": "Switzerland",
+      "source_text_summary": "The press release details EuroChem's financial performance, noting that the acquisition and consolidation of BenTrei distribution assets in the US contributed positively to EBITDA growth. BenTrei is mentioned as part of the Sales Division, expanding distribution capabilities and opening new sales outlets."
+    },
+    "negative_or_cautionary_points": [
+      "The information is dated February 2017; the current status of the relationship may have changed.",
+      "The exact legal structure of the acquisition (e.g., full or partial ownership) is not explicitly stated."
+    ]
+  },
+  {
+    "canonical_name": "BPC Belarusian Potash Company",
+    "entity_name_raw": "BPC (Belarusian Potash Company)",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "The source text is EuroChem's 2011 Annual Report, which includes a Market drivers section discussing the potash market. BPC is mentioned in the context of potash market developments: 'BPC concludes a 6-month contract for potash supply at USD 400/MT (CFR) with Chinese buyers.' The report uses this as an example of global potash pricing trends, not as an indication of a direct relationship between EuroChem and BPC. There is no evidence of any contract, transaction, or trading relationship between EuroChem and BPC. The mention is purely as a third-party market reference.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "BPC concludes a 6-month contract for potash supply at USD 400/MT (CFR) with Chinese buyers. (from 'Potash' subsection of 'Market drivers')"
+      ]
+    },
+    "source_narrative": {
+      "file_id": "cca41060c2e7cfbb",
+      "target_company": "Eurochem",
+      "source_url": "https://fs.moex.com/content/annualreports/977/2/eurochem-annual-report-2011-eng.pdf",
+      "source_type": "official company website (annual report PDF)",
+      "source_origin_summary": "EuroChem's 2011 Annual Report and Accounts, an official corporate publication detailing financial performance, strategy, and market review.",
+      "date_last_updated": "2012-10-12",
+      "relevant_country": "Russia",
+      "source_text_summary": "The Annual Report covers EuroChem's operations, financials, and market environment. BPC is referenced in the potash market commentary as an example of a contract with Chinese buyers, illustrating price benchmarks. No direct business relationship with EuroChem is indicated."
+    },
+    "negative_or_cautionary_points": [
+      "BPC is mentioned only as a market participant in a generic industry overview, not as a counterparty to EuroChem.",
+      "No evidence of any direct or indirect trading relationship between EuroChem and BPC.",
+      "The source is a self-reported corporate document, and the mention is purely contextual."
+    ]
+  },
+  {
+    "canonical_name": "Canpotex",
+    "entity_name_raw": "Canpotex",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "Canpotex is mentioned in EuroChem's 2011 Annual Report as a potash marketing entity that entered into a contract with China. The source states: 'In early 2011, the Belarusian Potash Company (BPC) entered into a six-month contract with Chinese buyers... Canpotex followed with a similar half-year contract with China...' This is part of a broader discussion of global potash market trends and does not indicate any direct commercial relationship between EuroChem and Canpotex. There is no evidence of negotiations, contracts, invoices, or any other trading relationship between the two. Canpotex appears solely as an industry reference.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "In early 2011, the Belarusian Potash Company (BPC) entered into a six-month contract with Chinese buyers at a price of USD 400/tonne (CFR). Canpotex followed with a similar half-year contract with China and confirmed the trend to shorter-term six-month contracts, versus the one-year agreements previously in place."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "cca41060c2e7cfbb",
+      "target_company": "Eurochem",
+      "source_url": "https://fs.moex.com/content/annualreports/977/2/eurochem-annual-report-2011-eng.pdf",
+      "source_type": "official company annual report",
+      "source_origin_summary": "EuroChem's 2011 Annual Report and Accounts, detailing financial performance, strategy, acquisitions, and market activities.",
+      "date_last_updated": "2012-10-12",
+      "relevant_country": "Russia",
+      "source_text_summary": "The annual report includes a section on potash market developments where Canpotex is noted for entering into a contract with China, alongside other industry participants, to illustrate market trends."
+    },
+    "negative_or_cautionary_points": [
+      "Canpotex is mentioned only in the context of general potash market commentary, not as a direct counterparty to EuroChem.",
+      "No contractual, financial, or shipping links between EuroChem and Canpotex are established.",
+      "The reference does not imply any current or intended trading relationship."
+    ]
+  },
+  {
+    "canonical_name": "Cargill",
+    "entity_name_raw": "Cargill",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "The source text is EuroChem's 2011 Annual Report and Accounts. Cargill is mentioned exactly once, in a timeline of industry events on page 18, as: 'Cargill announces plans to spin off its 64% majority stake in Mosaic to its shareholders and creditors in a USD 24.3bn deal.' This is presented as a notable M&A development in the fertilizer sector, not as a trading relationship between Cargill and EuroChem. No contract, transaction, invoice, shipment, or commercial interaction between the two companies is described or implied. The mention is purely contextual to the broader market environment.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Cargill announces plans to spin off its 64% majority stake in Mosaic to its shareholders and creditors in a USD 24.3bn deal."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "cca41060c2e7cfbb",
+      "target_company": "Eurochem",
+      "source_url": "https://fs.moex.com/content/annualreports/977/2/eurochem-annual-report-2011-eng.pdf",
+      "source_type": "official company annual report",
+      "source_origin_summary": "EuroChem's 2011 Annual Report and Accounts, a corporate publication detailing financial performance, strategy, and market activities.",
+      "date_last_updated": "2012-10-12",
+      "relevant_country": "Russia",
+      "source_text_summary": "The report includes a market driver timeline that references Cargill's plan to spin off its Mosaic stake as an industry event, without indicating any direct commercial ties to EuroChem."
+    },
+    "negative_or_cautionary_points": [
+      "Cargill is mentioned only in the context of an industry M&A event, not as a trading partner.",
+      "The mention is from a self-published annual report and carries persuasive rather than probative evidentiary weight for a trading relationship.",
+      "No evidence of any goods, services, monetary exchange, or contractual arrangement between Cargill and EuroChem."
+    ]
+  },
+  {
+    "canonical_name": "Citigroup",
+    "entity_name_raw": "Citigroup",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "Citigroup acted as a joint global coordinator and joint manager/bookrunner on EuroChem Group AG's US$700m Eurobond issue in March 2019. This constitutes a direct commercial relationship involving the provision of financial services (underwriting, coordination) in exchange for fees. The source explicitly states: 'Citigroup and JP Morgan acted as joint global coordinators on the bond. Joint managers and bookrunners were: Citigroup, JP Morgan, Sberbank, Société Générale, UniCredit and VTB Capital.' The relationship is directly evidenced by the press release, though it does not detail contractual terms or fee amounts.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Citigroup and JP Morgan acted as joint global coordinators on the bond.",
+        "Joint managers and bookrunners were: Citigroup, JP Morgan, Sberbank, Société Générale, UniCredit and VTB Capital."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "77f3079bcb0dcd6b",
+      "target_company": "Eurochem",
+      "source_url": "https://www.eurochemgroup.com/media-announcements/eurochem-places-us700m-eurobond-issue/",
+      "source_type": "official company website",
+      "source_origin_summary": "Press release published on EuroChem Group AG's website announcing the successful placement of a US$700m Eurobond issue, including details on the financial institutions involved.",
+      "date_last_updated": "2019-06-25",
+      "relevant_country": "Switzerland",
+      "source_text_summary": "EuroChem Group AG announced a US$700m Eurobond issue on 18 March 2019. The press release names Citigroup as joint global coordinator and joint manager/bookrunner, alongside other financial institutions. The text provides direct evidence of a trading relationship between EuroChem and Citigroup in the form of a bond underwriting mandate."
+    },
+    "negative_or_cautionary_points": [
+      "The source is a corporate press release, not the executed contract, so the precise terms of the engagement (e.g., fees) are not disclosed.",
+      "The announcement includes legal disclaimers limiting its distribution, but these do not affect the factual statement of Citigroup's role.",
+      "The relationship is described at a single point in time; no evidence of an ongoing relationship beyond this transaction is provided."
+    ]
+  },
+  {
+    "canonical_name": "Clark Bailey",
+    "entity_name_raw": "Clark Bailey",
+    "entity_type_guess": "person",
+    "classification": "unclear",
+    "connection_narrative": "Clark Bailey is identified as Head of Mining at EuroChem and a host of the company’s conference call. This indicates an employment relationship with the target company, not a trading relationship as defined by the search objective (exchange of goods, services, or money between separate entities, or co-parties to a dispute). No evidence suggests Clark Bailey is a customer, supplier, counterparty, or other external trading partner of EuroChem. The mention is internal and incidental to the financial results press release.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "The conference call and Q&A session will be hosted by: - Andrey Ilyin, Chief Financial Officer - Clark Bailey, Head of Mining - Terje Bakken, Head of Marketing and Sales"
+      ]
+    },
+    "source_narrative": {
+      "file_id": "a2105706af42d0a4",
+      "target_company": "Eurochem",
+      "source_url": "https://www.eurochemgroup.com/media-announcements/eurochem-group-ag-fourth-quarter-fy-2016-ifrs-results/",
+      "source_type": "official company website",
+      "source_origin_summary": "Official press release from EuroChem Group AG announcing Q4 and full-year 2016 IFRS financial results, including operational updates and a conference call schedule.",
+      "date_last_updated": "2017-02-08",
+      "relevant_country": "Switzerland",
+      "source_text_summary": "The press release details EuroChem’s financial performance and mentions Clark Bailey solely as a company executive hosting a conference call. No trading relationship with an external entity is implied."
+    },
+    "negative_or_cautionary_points": [
+      "Clark Bailey is an employee of EuroChem, not an external entity in a trading relationship as required by the search objective.",
+      "The source only establishes his role within the company, not any business dealings between him and EuroChem as separate parties.",
+      "Employment relationships are outside the scope of the defined trading relationships."
+    ]
+  },
+  {
+    "canonical_name": "Corrigo Fertilizers FZ",
+    "entity_name_raw": "Corrigo Fertilizers FZ-LLC",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "The source text (a UK High Court judgment) states that in late 2022 or early 2023, the EuroChem group relocated its trading and logistics operations to the UAE by establishing two Dubai-based subsidiaries, one of which is Corrigo Fertilizers FZ-LLC. This indicates Corrigo is part of the EuroChem group corporate structure, but there is no evidence of a direct trading relationship (such as a contract, invoice, payment, or commercial dispute) between Corrigo Fertilizers FZ-LLC and the target company Eurochem. The mention is in the context of group restructuring following sanctions, not a bilateral business transaction.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Some time in late 2022 or early 2023, the EuroChem group trading and logistics operations were re-located from Switzerland to the UAE, through the establishment of two Dubai-based subsidiaries: EuroChem Trading Middle East DMCC and Corrigo Fertilizers FZ-LLC."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "4c9da62ae8978974",
+      "target_company": "Eurochem",
+      "source_url": "https://www.judiciary.uk/wp-content/uploads/2025/07/CL-2022-000456-Final-Judgment.pdf",
+      "source_type": "legal judgment",
+      "source_origin_summary": "A judgment from the High Court of England and Wales in a dispute over on-demand bonds issued by Societe Generale and ING in favor of EuroChem NW2, a subsidiary of Eurochem.",
+      "date_last_updated": "2025-07-31",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The judgment describes the EuroChem group's restructuring of trading operations to the UAE, mentioning Corrigo Fertilizers FZ-LLC as one of two new Dubai-based subsidiaries."
+    },
+    "negative_or_cautionary_points": [
+      "The source is a legal judgment, not a commercial register or trade document.",
+      "The mention of Corrigo is peripheral to the main dispute and does not provide details of any trading agreements or transactions with the target company.",
+      "The entity is a subsidiary, which may imply an internal relationship rather than an external trading relationship."
+    ]
+  },
+  {
+    "canonical_name": "Dmitry Strezhnev",
+    "entity_name_raw": "Dmitry Strezhnev",
+    "entity_type_guess": "person",
+    "classification": "unclear",
+    "connection_narrative": "Dmitry Strezhnev is the Chief Executive Officer of EuroChem, as quoted in the press release. The source does not indicate any separate business or trading relationship between Mr. Strezhnev and EuroChem; he speaks as a representative of the company. No evidence of a trading relationship (e.g., contract, invoicing, supply) is present.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "said EuroChem CEO Dmitry Strezhnev"
+      ]
+    },
+    "source_narrative": {
+      "file_id": "a2105706af42d0a4",
+      "target_company": "Eurochem",
+      "source_url": "https://www.eurochemgroup.com/media-announcements/eurochem-group-ag-fourth-quarter-fy-2016-ifrs-results/",
+      "source_type": "official company website",
+      "source_origin_summary": "A financial results press release from EuroChem Group AG dated 8 February 2017, reporting Q4 and full-year 2016 IFRS results, including financial performance, acquisitions, project financing, and outlook.",
+      "date_last_updated": "2017-02-08",
+      "relevant_country": "Switzerland",
+      "source_text_summary": "The press release quotes CEO Dmitry Strezhnev commenting on distribution expansion and product optimization. He is identified as CEO, but there is no mention of any trading relationship between him and EuroChem."
+    },
+    "negative_or_cautionary_points": [
+      "Dmitry Strezhnev appears solely as corporate officer; no external business relationship is indicated.",
+      "The source is a corporate press release, which may not capture all private agreements.",
+      "The structured extract correctly identifies his role but does not imply a trading relationship."
+    ]
+  },
+  {
+    "canonical_name": "Dmitry Strezhnev",
+    "entity_name_raw": "Mr. Dmitry Strezhnev",
+    "entity_type_guess": "person",
+    "classification": "context_reference",
+    "connection_narrative": "Mr. Dmitry Strezhnev is identified in EuroChem Group's 2010 consolidated financial statements as the CEO of the Group and as holding a 5% interest in EuroChem Group S.E., the intermediate parent entity. This is an ownership and executive management relationship, not a trading relationship involving exchange of goods, services, or money, nor a commercial dispute. No contractual, transactional, or payment evidence is present. The source text (Note 1) confirms: 'The remaining 5% is held by Mr. Dmitry Strezhnev, CEO of the Group.' The structured extraction (INPUT B) accurately mirrors this statement. The connection is thus internal to the corporate structure and does not meet the search objective's criteria for a trading relationship.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "The remaining 5% is held by Mr. Dmitry Strezhnev, CEO of the Group."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "e3785a49cb1a9195",
+      "target_company": "Eurochem",
+      "source_url": "https://www.eurochemgroup.com/wp-content/uploads/2019/05/2010-42.pdf",
+      "source_type": "official company financial report",
+      "source_origin_summary": "EuroChem Group's 2010 consolidated financial statements prepared under IFRS, including independent auditor's report.",
+      "date_last_updated": "2024-08-21",
+      "relevant_country": "Russian Federation",
+      "source_text_summary": "The document contains the Group's financial statements and notes. Note 1 discloses the ownership structure, stating that Mr. Dmitry Strezhnev holds 5% of EuroChem Group S.E. and serves as CEO. No trading relationships are disclosed."
+    },
+    "negative_or_cautionary_points": [
+      "The connection is purely internal (ownership/management) and does not constitute a trading relationship as defined.",
+      "The document does not indicate any commercial transactions, contracts, or disputes involving Mr. Strezhnev and Eurochem.",
+      "The 2010 financial statements may not reflect current relationships."
+    ]
+  },
+  {
+    "canonical_name": "Eurasian Development Bank EDB",
+    "entity_name_raw": "Eurasian Development Bank (EDB)",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "EuroChem and Eurasian Development Bank (EDB) signed a memorandum of understanding (MoU) to consider EDB financing EuroChem's new fertilizer project in Kazakhstan. This MoU represents a direct commercial relationship involving potential financing—a trading relationship under the definition. The source text (INPUT C) explicitly states: 'EuroChem Mineral and Chemical Company CJSC (Moscow, Russia) and Eurasian Development Bank (EDB) signed a memorandum of understanding to consider EDB financing EuroChem's new Kazakhstan project.' INPUT B correctly mirrors this. While the MoU is a preliminary agreement, not necessarily a final binding contract, it evidences an actual commercial engagement between the two parties.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "EuroChem Mineral and Chemical Company CJSC (Moscow, Russia) and Eurasian Development Bank (EDB) signed a memorandum of understanding to consider EDB financing EuroChem's new Kazakhstan project."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "48b71e9ac93be1b6",
+      "target_company": "Eurochem",
+      "source_url": "https://www.industrialinfo.com/news/article/eurochem-steadily-moves-toward-construction-of-kazakhstan-fertilizer-plant--162073",
+      "source_type": "media article",
+      "source_origin_summary": "News article from Industrial Info Resources, a provider of global industrial market intelligence, reporting on EuroChem's fertilizer plant plans in Kazakhstan and its financing arrangements.",
+      "date_last_updated": "2010-06-22",
+      "relevant_country": "Kazakhstan",
+      "source_text_summary": "The article states that EuroChem and EDB signed an MoU to consider EDB financing EuroChem's Kazakhstan project. It also details the purchase of a state-owned plant and the planned construction timeline and capacity."
+    },
+    "negative_or_cautionary_points": [
+      "The relationship is based on a memorandum of understanding, not a definitive financing agreement; it reflects an intention to explore financing, not necessarily a final commitment.",
+      "The article is dated June 2010; the current status of the project and financing arrangement is unknown.",
+      "The source is a third-party industry news article, not an official press release from EuroChem or EDB, though Industrial Info Resources is generally considered a reputable source for industrial project intelligence."
+    ]
+  }
+]

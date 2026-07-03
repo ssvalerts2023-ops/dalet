@@ -1,0 +1,259 @@
+{
+  "status": "ok",
+  "prompt_file": "C:\\Codex\\infoflow\\runs\\Eurochem\\07_updated_background_report_prompt.rendered.txt",
+  "background_file": "C:\\Codex\\infoflow\\runs\\Eurochem\\seed.txt",
+  "findings_file": "C:\\Codex\\infoflow\\runs\\Eurochem\\06_relationship_findings.json",
+  "output_background": "C:\\Codex\\infoflow\\runs\\Eurochem\\07_updated_background_report.txt",
+  "output_csv": "C:\\Codex\\infoflow\\runs\\Eurochem\\07_background_change_log.csv",
+  "output_diff": "C:\\Codex\\infoflow\\runs\\Eurochem\\07_background_diff.html",
+  "artifact_dir": "C:\\Codex\\infoflow\\runs\\Eurochem\\07_background_update_artifacts",
+  "country_relevance_csv": "C:\\Codex\\infoflow\\runs\\Eurochem\\07_country_relevance.csv",
+  "country_relevance": {
+    "total_files": 34,
+    "undetermined_files": 1,
+    "ranked_countries": [
+      {
+        "rank": 1,
+        "country": "United Kingdom",
+        "file_count": 11,
+        "share_pct": 32.4
+      },
+      {
+        "rank": 2,
+        "country": "Russia",
+        "file_count": 5,
+        "share_pct": 14.7
+      },
+      {
+        "rank": 3,
+        "country": "Switzerland",
+        "file_count": 4,
+        "share_pct": 11.8
+      },
+      {
+        "rank": 4,
+        "country": "Italy",
+        "file_count": 2,
+        "share_pct": 5.9
+      },
+      {
+        "rank": 5,
+        "country": "Kazakhstan",
+        "file_count": 2,
+        "share_pct": 5.9
+      },
+      {
+        "rank": 6,
+        "country": "United States",
+        "file_count": 2,
+        "share_pct": 5.9
+      },
+      {
+        "rank": 7,
+        "country": "Belgium",
+        "file_count": 1,
+        "share_pct": 2.9
+      },
+      {
+        "rank": 8,
+        "country": "China",
+        "file_count": 1,
+        "share_pct": 2.9
+      },
+      {
+        "rank": 9,
+        "country": "European Union",
+        "file_count": 1,
+        "share_pct": 2.9
+      },
+      {
+        "rank": 10,
+        "country": "India",
+        "file_count": 1,
+        "share_pct": 2.9
+      },
+      {
+        "rank": 11,
+        "country": "Lithuania",
+        "file_count": 1,
+        "share_pct": 2.9
+      },
+      {
+        "rank": 12,
+        "country": "Russian Federation",
+        "file_count": 1,
+        "share_pct": 2.9
+      },
+      {
+        "rank": 13,
+        "country": "US",
+        "file_count": 1,
+        "share_pct": 2.9
+      }
+    ]
+  },
+  "model": "deepseek-v4-pro",
+  "block_size": 10,
+  "block_count": 11,
+  "blocks": [
+    {
+      "block_no": 1,
+      "item_count": 10,
+      "canonical_names": [
+        "Achema",
+        "Acron",
+        "Advolis",
+        "Agrifos",
+        "Aleksandra Melnichenko",
+        "Andrey Melnichenko",
+        "Arkady Rotenberg",
+        "BASF",
+        "Beidahuang Group"
+      ],
+      "attempts_used": 1
+    },
+    {
+      "block_no": 2,
+      "item_count": 10,
+      "canonical_names": [
+        "BenTrei",
+        "BPC Belarusian Potash Company",
+        "Canpotex",
+        "Cargill",
+        "Citigroup",
+        "Clark Bailey",
+        "Corrigo Fertilizers FZ",
+        "Dmitry Strezhnev",
+        "Eurasian Development Bank EDB"
+      ],
+      "attempts_used": 1
+    },
+    {
+      "block_no": 3,
+      "item_count": 7,
+      "canonical_names": [
+        "EuroChem Agro France",
+        "EuroChem Antwerpen",
+        "EuroChem Capital Management",
+        "EuroChem Finance Designated Activity Company",
+        "EuroChem Group",
+        "EuroChem North America"
+      ],
+      "attempts_used": 1
+    },
+    {
+      "block_no": 4,
+      "item_count": 10,
+      "canonical_names": [
+        "EuroChem North West 2",
+        "EuroChem Trading Middle East DMCC",
+        "EuroChem Trading RUS",
+        "Fertiberia",
+        "Fertilizantes Tocantins"
+      ],
+      "attempts_used": 1
+    },
+    {
+      "block_no": 5,
+      "item_count": 10,
+      "canonical_names": [
+        "Fertilizers Europe",
+        "Government Appointed Administrator",
+        "Heilongjiang Beidahuang Farms",
+        "ICL",
+        "ING",
+        "ING Bank",
+        "Joint Stock Company Apatit JSC Apatit",
+        "K S Aktiengesellschaft",
+        "Lifosa",
+        "Linea"
+      ],
+      "attempts_used": 1
+    },
+    {
+      "block_no": 6,
+      "item_count": 10,
+      "canonical_names": [
+        "Lineboro Trust",
+        "Linetrust PTC",
+        "LLC MT Russia",
+        "LLC Severneft Urengoy",
+        "Loesche",
+        "Loesche Automation",
+        "Loesche Gus",
+        "Maaden",
+        "Maire Tecnimont"
+      ],
+      "attempts_used": 1
+    },
+    {
+      "block_no": 7,
+      "item_count": 10,
+      "canonical_names": [
+        "MCC EuroChem",
+        "MOPCO Agrium",
+        "Mr Melnichenko",
+        "MT Russia",
+        "Novomoskovskiy Azot",
+        "OJSC Nevinnomyssky Azot Nevinka Azot",
+        "Orascom",
+        "Otkritie FC Bank"
+      ],
+      "attempts_used": 1
+    },
+    {
+      "block_no": 8,
+      "item_count": 10,
+      "canonical_names": [
+        "Phosagro",
+        "Phosphorit",
+        "PotashCorp",
+        "PricewaterhouseCoopers",
+        "ProTech Lab",
+        "SACE",
+        "Sillamae Terminal",
+        "Singenta",
+        "Sinochem"
+      ],
+      "attempts_used": 1
+    },
+    {
+      "block_no": 9,
+      "item_count": 9,
+      "canonical_names": [
+        "Société Générale",
+        "Sorfert Algérie",
+        "Squire Patton Boggs",
+        "Tecnimont"
+      ],
+      "attempts_used": 1
+    },
+    {
+      "block_no": 10,
+      "item_count": 10,
+      "canonical_names": [
+        "Tecnimont S P A",
+        "Tecnimont SpA and Anor",
+        "Transami Air Cargo",
+        "Transatlantica Commodities",
+        "U S International Trade Commission ITC",
+        "United States Office of Foreign Assets Control OFAC",
+        "UralChem",
+        "Uralkali",
+        "Vale"
+      ],
+      "attempts_used": 1
+    },
+    {
+      "block_no": 11,
+      "item_count": 4,
+      "canonical_names": [
+        "VEB RF",
+        "VTB Bank",
+        "Zakłady Azotowe Anwil",
+        "Zakłady Azotowe Puławy"
+      ],
+      "attempts_used": 1
+    }
+  ]
+}

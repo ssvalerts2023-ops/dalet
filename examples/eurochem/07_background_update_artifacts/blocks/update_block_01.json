@@ -1,0 +1,292 @@
+[
+  {
+    "canonical_name": "Achema",
+    "entity_name_raw": "Achema AB",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "Achema AB is listed in Council Regulation (EC) No 661/2008 as one of the 23 Community producers of ammonium nitrate, with its location in Jonavos, Lithuania. The regulation concerns anti-dumping duties on imports of ammonium nitrate from Russia, with Eurochem as an exporting producer under investigation. Achema AB is part of the Community industry potentially injured by dumped imports, but the source text contains no evidence of any direct commercial relationship (such as sales, contracts, or exchange of goods/services) between Achema AB and Eurochem. The connection is limited to both entities appearing in the same anti-dumping proceeding: Eurochem as an exporter subject to the investigation and Achema AB as a Community producer cooperating in the expiry review. This constitutes a context reference as Achema AB is connected to the broader subject matter (the anti-dumping measure) but not shown to have a trading relationship with Eurochem.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Within the Community, the like product is manufactured by 23 producers whose output constitutes the total Community production of the like product within the meaning of Article 4(1) of the basic Regulation. Achema AB (Jonavos, Lithuania),",
+        "EuroChem alleged and provided sufficient prima facie evidence that circumstances had changed and, in particular, that a comparison of normal value based on its own data with export prices of the product concerned when sold for export to the Community would lead to a reduction of dumping significantly below the level of the current measures.",
+        "As these 11 Community producers accounted for more than 75 % of the total Community production during the ERIP, it is therefore considered that they account for a major proportion of the total Community production of the like product. They are therefore deemed to constitute the Community industry ... Achema AB (Jonavos, Lithuania), ..."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "de0f13a4371d63db",
+      "target_company": "Eurochem",
+      "source_url": "https://www.legislation.gov.uk/eur/2008/661/contents/data.html",
+      "source_type": "government source",
+      "source_origin_summary": "This is an EU Council Regulation (EC) No 661/2008 of 8 July 2008 imposing a definitive anti-dumping duty on imports of ammonium nitrate originating in Russia, following an expiry review and a partial interim review. It sets out procedural history, dumping and injury findings, and lists cooperating Community producers.",
+      "date_last_updated": "2026-07-02",
+      "relevant_country": "Russia",
+      "source_text_summary": "The regulation details anti-dumping measures against Russian ammonium nitrate, with Eurochem as an exporting producer. It names Achema AB among the Community producers that cooperated in the expiry review and constitute the Community industry. There is no mention of any direct dealings between Achema AB and Eurochem."
+    },
+    "negative_or_cautionary_points": [
+      "The source is a legislative text, not a commercial record; it does not document any transactions or contractual links between Achema AB and Eurochem.",
+      "Achema AB’s appearance is solely as a Community producer potentially affected by dumped imports, not as a counterparty to Eurochem.",
+      "The anti-dumping investigation is an administrative proceeding rather than a direct commercial dispute between the two named entities.",
+      "No evidence of any exchange of goods, services, or money between Achema AB and Eurochem is present in the text."
+    ]
+  },
+  {
+    "canonical_name": "Acron",
+    "entity_name_raw": "Acron",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "Acron is a Russian exporter of ammonium nitrate, mentioned in the EU Council Regulation (EC) No 661/2008 alongside EuroChem as a cooperating party in an anti-dumping investigation. The source text states: 'Three Russian exporting producers/distributors. These companies were: EuroChem, Acron (‘Acron’), and JSC Minudiobreniya.' The regulation reveals that both companies were investigated for dumping and offered price undertakings, but there is no indication of any direct commercial relationship (e.g., contract, payment, shipment) between EuroChem and Acron. They are separate legal entities competing in the export of ammonium nitrate to the EU, and their only connection is being subject to the same regulatory proceeding. This does not establish a trading relationship as defined by the search objective.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Three Russian exporting producers/distributors. These companies were: EuroChem, Acron (‘Acron’), and JSC Minudiobreniya.",
+        "the investigation showed that dumping took place during the ERIP. When comparing weighted average actual export prices with a weighted average normal value, this comparison showed a dumping margin of over 74 % for EuroChem, over 54 % for Acron and over 92 % for Minudiobreniya."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "de0f13a4371d63db",
+      "target_company": "Eurochem",
+      "source_url": "https://www.legislation.gov.uk/eur/2008/661/contents/data.html",
+      "source_type": "legislation",
+      "source_origin_summary": "EU Council Regulation imposing a definitive anti-dumping duty on ammonium nitrate from Russia after an expiry review and a partial interim review.",
+      "date_last_updated": "2026-07-02",
+      "relevant_country": "Russia",
+      "source_text_summary": "The source is the text of the regulation laying out findings and measures. It identifies EuroChem and Acron as cooperating Russian exporting producers of ammonium nitrate, along with their dumping margins and the acceptance of their price undertakings. No interaction between EuroChem and Acron is described."
+    },
+    "negative_or_cautionary_points": [
+      "The structured extraction (Input B) suggests a trading relationship, but this likely refers to their separate export activities to the EU, not a relationship between EuroChem and Acron.",
+      "No evidence of any direct commercial dealings (contracts, payments, shipments) between EuroChem and Acron.",
+      "Both are merely subject to the same anti-dumping proceeding, which is a regulatory action, not a bilateral business relationship."
+    ]
+  },
+  {
+    "canonical_name": "Advolis",
+    "entity_name_raw": "Advolis SAS",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "The source text (a UK High Court judgment) states that EuroChem AG, a key entity within the Eurochem group, engaged Advolis SAS as an audit and regulatory services provider. Specifically, Advolis was engaged to audit EuroChem AG and its EU subsidiaries for compliance with EU sanctions. Advolis issued a series of reports confirming compliance. This constitutes a direct commercial relationship for services between Advolis SAS and the Eurochem group (through EuroChem AG). The judgment does not provide contractual details, but the engagement is explicitly stated, and the audits were performed. The structured extract (INPUT B) accurately reflects this relationship.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "EuroChem AG also engaged a French audit and regulatory services provider, Advolis SAS (“Advolis”).",
+        "Advolis has conducted audits of EuroChem AG and all its EU subsidiaries, to check for compliance by those companies with the EU sanctions regime, including the prohibition on making funds or economic resources available to or for the benefit of Mr and Mrs Melnichenko.",
+        "Advolis has now issued a series of reports, each confirming that EuroChem AG and its EU subsidiaries have complied with sanctions and have not made any funds or other economic resources available to any designated person."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "4c9da62ae8978974",
+      "target_company": "Eurochem",
+      "source_url": "https://www.judiciary.uk/wp-content/uploads/2025/07/CL-2022-000456-Final-Judgment.pdf",
+      "source_type": "government source",
+      "source_origin_summary": "Judgment of the High Court of England and Wales (Commercial Court) in a dispute over on-demand bonds and EU sanctions involving EuroChem entities.",
+      "date_last_updated": "2025-07-31",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The judgment recounts that EuroChem AG engaged Advolis SAS to audit its compliance with EU sanctions; Advolis issued reports confirming compliance."
+    },
+    "negative_or_cautionary_points": [
+      "The source is a judicial finding, not a direct commercial record (e.g., contract or invoice), but it is reliable as evidence of the engagement.",
+      "The relationship is with EuroChem AG, a subsidiary of the target company 'Eurochem'; the target may refer to the group level, but the engagement is through a subsidiary."
+    ]
+  },
+  {
+    "canonical_name": "Agrifos",
+    "entity_name_raw": "Agrifos",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "Agrifos is referenced in EuroChem's 2011 Annual Report solely as an industry participant that permanently shut down its phosphoric acid and DAP/MAP units in Pasadena, Texas, removing capacity from the phosphate market. The mention occurs within the 'Market drivers' section of the Phosphates segment review, where EuroChem discusses broader market conditions affecting supply and demand. There is no indication of any trading relationship—such as buyer, supplier, contract, payment, or logistics arrangement—between EuroChem and Agrifos. The reference is purely contextual, illustrating a factor that influenced the phosphate industry, not a direct commercial link.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "In Q1 2011, Agrifos permanently shut down its phosphoric acid and DAP/MAP units in Pasadena, Texas, removing 280 KMT of P2O5 acid capacity, and 500 KMT of DAP/MAP capacity from the market."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "cca41060c2e7cfbb",
+      "target_company": "Eurochem",
+      "source_url": "https://fs.moex.com/content/annualreports/977/2/eurochem-annual-report-2011-eng.pdf",
+      "source_type": "annual report",
+      "source_origin_summary": "EuroChem's 2011 Annual Report and Accounts, a detailed corporate publication covering financial performance, operational segments, market analysis, and governance.",
+      "date_last_updated": "2012-10-12",
+      "relevant_country": "Russia",
+      "source_text_summary": "The report includes a market drivers section where Agrifos is cited as an example of capacity removal in the phosphate industry, with no evidence of a direct commercial relationship with EuroChem."
+    },
+    "negative_or_cautionary_points": [
+      "Agrifos is only mentioned as a market event; the source does not show any trading relationship (e.g., buyer, supplier, contract) with EuroChem.",
+      "The structured extraction accurately captures the mention but overstates any connection by labeling it as a 'trading relationship' in the broader search context."
+    ]
+  },
+  {
+    "canonical_name": "Aleksandra Melnichenko",
+    "entity_name_raw": "Aleksandra Melnichenko",
+    "entity_type_guess": "person",
+    "classification": "context_reference",
+    "connection_narrative": "Aleksandra Melnichenko is the wife of Andrey Melnichenko, the founder of the EuroChem group, and is mentioned in the source text (a UK High Court judgment) as part of the ownership and control structure of EuroChem. She became the discretionary beneficiary of the Firstline Trust, which indirectly owns EuroChem, after her husband's resignation. She is also designated under EU sanctions and is described as her husband's proxy. However, the source does not indicate any trading relationship between Aleksandra Melnichenko and EuroChem. She is not a party to any commercial contract, transaction, or dispute involving the exchange of goods, services, or money with EuroChem. Her connection is limited to the indirect ownership/control context discussed in the litigation, which is not a trading relationship as defined by the search objective.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "On 3 June 2022, the EU imposed sanctions on his wife, Mrs Aleksandra Melnichenko.",
+        "The Firstline Trust is a discretionary trust, which currently has one discretionary beneficiary – Mrs Melnichenko.",
+        "Aleksandra Melnichenko was designated on 3 June 2022.",
+        "Mrs Melnichenko automatically became the discretionary beneficiary and protector upon Mr Melnichenko's retirement.",
+        "Mrs Melnichenko was Mr Melnichenko’s proxy."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "4c9da62ae8978974",
+      "target_company": "Eurochem",
+      "source_url": "https://www.judiciary.uk/wp-content/uploads/2025/07/CL-2022-000456-Final-Judgment.pdf",
+      "source_type": "government source",
+      "source_origin_summary": "High Court of England and Wales judgment (neutral citation [2025] EWHC 1938 (Comm)) in a dispute between EuroChem entities and banks over on-demand bonds, addressing EU sanctions and the ownership/control of EuroChem by Andrey and Aleksandra Melnichenko.",
+      "date_last_updated": "2025-07-31",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The judgment provides detailed findings on the corporate and trust structure above EuroChem, noting that Aleksandra Melnichenko became the discretionary beneficiary of the Firstline Trust after her husband's resignation and is designated under EU sanctions. She is referenced solely in the context of determining whether EuroChem is owned or controlled by sanctioned persons; there is no mention of any trading or commercial relationship between her and EuroChem."
+    },
+    "negative_or_cautionary_points": [
+      "Aleksandra Melnichenko is not shown to have any trading relationship with Eurochem; her connection is only through indirect ownership/control and sanctions designation.",
+      "The source does not include any evidence of contracts, payments, shipments, or other commercial exchanges between Aleksandra Melnichenko and Eurochem.",
+      "Her role is purely that of a trust beneficiary and a sanctioned individual whose status is relevant to the legal dispute, not a commercial counterparty."
+    ]
+  },
+  {
+    "canonical_name": "Aleksandra Melnichenko",
+    "entity_name_raw": "Aleksandra Melnichenko",
+    "entity_type_guess": "person",
+    "classification": "context_reference",
+    "connection_narrative": "Aleksandra Melnichenko is the wife of Andrey Melnichenko, the founder of EuroChem Group. She was designated under EU sanctions alongside her husband and former CEO Vladimir Rashevsky. The source article discusses a dispute over on-demand bonds issued for a EuroChem subsidiary's fertilizer plant, where the banks refused payment partly due to the designation of Aleksandra Melnichenko. The court considered her a 'mere proxy' of her husband. However, the source does not indicate any direct trading relationship (exchange of goods, services, or money, or being a party to a dispute) between Aleksandra Melnichenko and Eurochem. She is not a counterparty to the bonds or construction contracts, nor is she a customer, supplier, or other commercial actor. Her relevance is solely in the context of sanctions enforcement affecting Eurochem-related transactions.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "the EU imposed sanctions under Council Regulation (EU) No 269/2014 (as amended) on Andrey Melnichenko, the founder of EuroChem Group, his wife Aleksandra Melnichenko and Vladimir Rashevsky, then CEO of EuroChem Group.",
+        "the evidence showed that Mrs Melnichenko was a mere proxy of Mr Melnichenko",
+        "When EuroChem NW2 made demands under the respective bonds, Société Générale and ING Bank refused to comply, arguing that ... the on demand guarantees were not enforceable, as their performance was rendered illegal as a result of the designations of Mr and Mrs Melnichenko and Mr Rashevsky."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "d682daf0d60b21c1",
+      "target_company": "Eurochem",
+      "source_url": "https://www.wfw.com/articles/sanctions-enforcement-trends-from-an-english-court-perspective/",
+      "source_type": "law firm article",
+      "source_origin_summary": "Article published by law firm WFW, analyzing trends in English court sanctions enforcement, with a focus on cases involving EuroChem, UniCredit, and others.",
+      "date_last_updated": "2026-06-30",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The article examines the EuroChem case where on-demand bonds were issued for a fertilizer plant. EU sanctions on Andrey Melnichenko, his wife Aleksandra, and the former CEO led to a dispute over payment. Aleksandra Melnichenko is identified as a sanctioned individual and considered a proxy for her husband, but no direct trading relationship with Eurochem is described."
+    },
+    "negative_or_cautionary_points": [
+      "Aleksandra Melnichenko is not a party to any contract or dispute involving Eurochem mentioned in the source.",
+      "Her connection to Eurochem is indirect, through her family relationship with the founder and her designation under sanctions as a proxy.",
+      "The source does not provide evidence of any exchange of goods, services, or money between her and Eurochem."
+    ]
+  },
+  {
+    "canonical_name": "Andrey Melnichenko",
+    "entity_name_raw": "Andrey Melnichenko",
+    "entity_type_guess": "person",
+    "classification": "context_reference",
+    "connection_narrative": "Andrey Melnichenko is referenced as the founder of EuroChem Group and was found by the English High Court to exercise de facto ownership and control over LLC EuroChem North-West-2 (EuroChem NW2), a subsidiary of EuroChem. The source describes how EU sanctions imposed on Mr Melnichenko affected the enforceability of on‑demand bonds issued in favour of EuroChem NW2. No evidence indicates a direct trading relationship (e.g., exchange of goods, services, or money) between Mr Melnichenko and EuroChem; the connection is one of ownership/control, which indirectly impacted bond payments. The relationship falls outside the scope of a direct commercial counterparty link and is presented only as contextual background to the sanctions‑related bond dispute.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "the EU imposed sanctions under Council Regulation (EU) No 269/2014 on Andrey Melnichenko, the founder of EuroChem Group",
+        "Mr Justice Bright held that EuroChem was both owned and controlled by Mr Melnichenko, notwithstanding a nominally independent discretionary trust structure and the involvement of Mrs Melnichenko as a supposed beneficial owner",
+        "the judge found that ... Mr Melnichenko retained de facto control, and that the trust structuring was ineffective to displace the EU sanctions"
+      ]
+    },
+    "source_narrative": {
+      "file_id": "d682daf0d60b21c1",
+      "target_company": "Eurochem",
+      "source_url": "https://www.wfw.com/articles/sanctions-enforcement-trends-from-an-english-court-perspective/",
+      "source_type": "legal analysis article",
+      "source_origin_summary": "Article published by law firm WFW, analysing trends in English court decisions on sanctions enforcement, with a section dedicated to the EuroChem bond dispute.",
+      "date_last_updated": "2026-06-30",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The article discusses the EuroChem case, where a court found that Andrey Melnichenko, designated under EU sanctions, owned and controlled EuroChem NW2, making payment under on‑demand bonds illegal absent a licence. It emphasises the court’s ‘substance over form’ approach to de facto control."
+    },
+    "negative_or_cautionary_points": [
+      "The source is a secondary legal commentary, not a primary business record.",
+      "No direct contractual or commercial trading instrument (invoice, purchase order, etc.) between Melnichenko and EuroChem is evidenced.",
+      "The relationship is limited to ownership/control, not a commercial exchange of goods or services.",
+      "The finding of control is based on a judicial assessment in a sanctions context, which may not reflect a formal ongoing business relationship.",
+      "The article summarises a single High Court judgment; the extent to which the control finding extends to all EuroChem entities is not detailed here."
+    ]
+  },
+  {
+    "canonical_name": "Arkady Rotenberg",
+    "entity_name_raw": "Arkady Rotenberg",
+    "entity_type_guess": "person",
+    "classification": "context_reference",
+    "connection_narrative": "EuroChem's 2011 annual report mentions that 'Russian businessman Arkady Rotenberg reportedly acquires Russia's Rossosh Mineral Fertilizers.' This is in the context of industry news. EuroChem itself had previously tried to acquire Rossosh ('In May, a EuroChem-led group of investors indicated its willingness to acquire Russian ammonia and NPK producer Rossosh, but was eventually priced out'). There is no evidence of any direct trading relationship between EuroChem and Arkady Rotenberg. The mention indicates that Rotenberg acquired an asset that EuroChem was interested in, making them competitors in that acquisition, but no business relationship is established.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Russian businessman Arkady Rotenberg reportedly acquires Russia's Rossosh Mineral Fertilizers.",
+        "In May, a EuroChem-led group of investors indicated its willingness to acquire Russian ammonia and NPK producer Rossosh, but was eventually priced out."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "cca41060c2e7cfbb",
+      "target_company": "Eurochem",
+      "source_url": "https://fs.moex.com/content/annualreports/977/2/eurochem-annual-report-2011-eng.pdf",
+      "source_type": "official company website",
+      "source_origin_summary": "EuroChem's 2011 Annual Report and Accounts PDF document, published on the MOEX corporate information disclosure server.",
+      "date_last_updated": "2012-10-12",
+      "relevant_country": "Russia",
+      "source_text_summary": "The annual report covers EuroChem's financial and operational performance, strategy, and market environment. It includes a timeline of industry events, noting that Arkady Rotenberg reportedly acquired Rossosh Mineral Fertilizers, a target EuroChem had also pursued."
+    },
+    "negative_or_cautionary_points": [
+      "No direct business relationship between EuroChem and Arkady Rotenberg is indicated; the mention is in an industry news context.",
+      "The acquisition by Rotenberg makes him a competitor for the same asset, not a trading counterparty.",
+      "The source only provides a brief, unconfirmed report about Rotenberg's acquisition; no contractual or commercial linkage to EuroChem."
+    ]
+  },
+  {
+    "canonical_name": "BASF",
+    "entity_name_raw": "BASF AG",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "BASF AG is listed as a Community producer of ammonium nitrate in the EU anti-dumping investigation concerning imports from Russia, in which EuroChem is an exporting producer subject to the investigation. The regulation imposes anti-dumping duties on EuroChem after finding dumping and injury to the Community industry, which includes BASF AG. Thus, BASF AG and EuroChem are counterparties in the same trade dispute (the anti-dumping proceeding). The source does not indicate any direct commercial transactions between them, only their involvement in this regulatory dispute.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "BASF AG (Ludwigshafen, Germany),",
+        "The request was lodged by the European Fertiliser Manufacturers Association (EFMA, the applicant), on behalf of producers representing a major proportion, in this case more than 50 %, of the total Community production of AN.",
+        "As these 11 Community producers accounted for more than 75 % of the total Community production during the ERIP, it is therefore considered that they account for a major proportion of the total Community production of the like product. They are therefore deemed to constitute the Community industry within the meaning of Article 4(1) and Article 5(4) of the basic Regulation and will hereinafter be referred to as the ‘Community industry’."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "de0f13a4371d63db",
+      "target_company": "Eurochem",
+      "source_url": "https://www.legislation.gov.uk/eur/2008/661/contents/data.html",
+      "source_type": "government source",
+      "source_origin_summary": "EU Council Regulation (EC) No 661/2008 imposing a definitive anti-dumping duty on imports of ammonium nitrate from Russia, following expiry and interim reviews. It details the investigation, dumping margins for EuroChem and other Russian producers, and the Community industry.",
+      "date_last_updated": "2026-07-02",
+      "relevant_country": "Russia",
+      "source_text_summary": "The regulation lists BASF AG as a Community producer of the like product (ammonium nitrate) and part of the Community industry that cooperated in the anti-dumping investigation against Russian exports, including those from EuroChem."
+    },
+    "negative_or_cautionary_points": [
+      "BASF AG is not shown to have a direct commercial relationship with EuroChem (e.g., buyer-supplier); the connection is through being on opposite sides of an anti-dumping dispute.",
+      "The source is a legal regulation, providing evidence of BASF AG's role as a domestic producer in the proceeding, not evidence of contractual or transactional links with EuroChem.",
+      "The mention of BASF AG is one of many Community producers; its individual role or specific interactions with EuroChem are not detailed."
+    ]
+  },
+  {
+    "canonical_name": "Beidahuang Group",
+    "entity_name_raw": "Beidahuang Group",
+    "entity_type_guess": "company",
+    "classification": "context_reference",
+    "connection_narrative": "Beidahuang Group is mentioned solely as the parent company of Heilongjiang Beidahuang Farms, the actual counterparty that signed a Memorandum of Understanding (MOU) with EuroChem. The source states that EuroChem signed an MOU with Heilongjiang Beidahuang Farms, which is 'part of Beidahuang Group'. There is no evidence of a direct trading relationship, contract, or transaction between EuroChem and Beidahuang Group itself. Beidahuang Group appears only as an affiliate reference, not as a party to the MOU or any demonstrated business arrangement with EuroChem.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "EuroChem Group AG … announces the signing of a Memorandum of Understanding (“MOU”) with Heilongjiang Beidahuang Farms, part of Beidahuang Group, China’s largest agricultural company.",
+        "The MOU will see EuroChem supply potash and other NPK fertilizers to Heilongjiang Beidahuang Farms."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "8ec45d27bb46d54b",
+      "target_company": "Eurochem",
+      "source_url": "https://www.eurochemgroup.com/media-announcements/eurochem-signs-mou-with-heilongjiang-beidahuang-farms-to-supply-potash-and-npk-fertilizers/",
+      "source_type": "official company website",
+      "source_origin_summary": "A press release from EuroChem's official website announcing a Memorandum of Understanding with Heilongjiang Beidahuang Farms.",
+      "date_last_updated": "2019-06-25",
+      "relevant_country": "China",
+      "source_text_summary": "The press release, dated July 12, 2018, announces an MOU between EuroChem and Heilongjiang Beidahuang Farms for the supply of potash and NPK fertilizers. It notes that Heilongjiang Beidahuang Farms is part of Beidahuang Group. No direct agreement or relationship with Beidahuang Group itself is mentioned."
+    },
+    "negative_or_cautionary_points": [
+      "Beidahuang Group is not a signatory to the MOU; the counterparty is its subsidiary Heilongjiang Beidahuang Farms.",
+      "The mention of Beidahuang Group is purely contextual, identifying the parent of the contracting party.",
+      "The source does not indicate any direct commercial relationship, contract, or transaction between EuroChem and Beidahuang Group.",
+      "The MOU is a non-binding preliminary agreement and may not have resulted in a final contract or enduring trading relationship.",
+      "The source is from 2019 and may not reflect the current status of any relationship."
+    ]
+  }
+]

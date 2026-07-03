@@ -1,0 +1,116 @@
+[
+  {
+    "canonical_name": "VEB RF",
+    "entity_name_raw": "VEB.RF",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "VEB.RF is identified in the UK High Court judgment as one of the Russian banks that provided alternative financing to EuroChem NW2, a subsidiary of Eurochem, through a Syndicated Loan Agreement dated 30 December 2020 (as amended). This establishes a direct lender-borrower commercial relationship between VEB.RF and EuroChem NW2, an entity within the Eurochem group. The judgment states that EuroChem NW2 obtained alternative finance from Russian banks, including VEB.RF, after sanctions were imposed. The relationship is a clear example of a trading relationship involving the exchange of money.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "EuroChem NW2 obtained alternative finance from Russian banks. This was by way of a Syndicated Loan Agreement dated 30 December 2020, as amended and restated from time to time, with amongst others (i) VTB Bank (ii) VEB.RF (iii) Otkritie FC Bank (iv) Gazprombank and (v) Sberbank.",
+        "All these banks except Gazprombank are subject to EU sanctions."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "4c9da62ae8978974",
+      "target_company": "Eurochem",
+      "source_url": "https://www.judiciary.uk/wp-content/uploads/2025/07/CL-2022-000456-Final-Judgment.pdf",
+      "source_type": "government source",
+      "source_origin_summary": "This is a judgment from the High Court of England and Wales (Case No: CL-2022-000456) in a dispute over on-demand bonds issued by Societe Generale and ING in favor of EuroChem NW2, a subsidiary of Eurochem. The judgment addresses sanctions, ownership, and control issues.",
+      "date_last_updated": "2025-07-31",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The judgment states that after sanctions were imposed, EuroChem NW2 found alternative finance from Russian banks, including VEB.RF, via a Syndicated Loan Agreement. This information is presented in the context of explaining how the project continued despite sanctions."
+    },
+    "negative_or_cautionary_points": [
+      "The judgment does not provide details on loan amounts, specific terms, or whether the loan has been repaid.",
+      "VEB.RF is itself subject to EU sanctions, which may affect the current status of the relationship.",
+      "The relationship is specifically with EuroChem NW2, not directly with the broader Eurochem group or EuroChem AG.",
+      "The judgment is a legal document that references the loan in passing; it is not a primary source on the loan agreement itself."
+    ]
+  },
+  {
+    "canonical_name": "VTB Bank",
+    "entity_name_raw": "VTB Bank",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "VTB Bank is a Russian bank that is a lender under a Syndicated Loan Agreement dated 30 December 2020 (as amended and restated) with EuroChem NW2, a subsidiary of Eurochem. By extending financing to EuroChem NW2, VTB Bank is in a direct trading relationship with the Eurochem group. The High Court judgment in this matter specifically identifies VTB Bank as one of the lenders providing alternative finance to EuroChem NW2 after sanctions disrupted the original project financing.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "EuroChem NW2 found alternative finance, largely from Russian banks which are subject to EU and other sanctions.",
+        "This was by way of a Syndicated Loan Agreement dated 30 December 2020, as amended and restated from time to time, with amongst others (i) VTB Bank (ii) VEB.RF (iii) Otkritie FC Bank (iv) Gazprombank and (v) Sberbank.",
+        "All these banks except Gazprombank are subject to EU sanctions."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "4c9da62ae8978974",
+      "target_company": "Eurochem",
+      "source_url": "https://www.judiciary.uk/wp-content/uploads/2025/07/CL-2022-000456-Final-Judgment.pdf",
+      "source_type": "court judgment",
+      "source_origin_summary": "This is a judgment of the High Court of England and Wales (Commercial Court) in a dispute over on-demand bonds. The court references the alternative financing obtained by EuroChem NW2, including a syndicated loan from Russian banks, among them VTB Bank.",
+      "date_last_updated": "2025-07-31",
+      "relevant_country": "United Kingdom",
+      "source_text_summary": "The judgment confirms that EuroChem NW2, a subsidiary of Eurochem, entered into a Syndicated Loan Agreement dated 30 December 2020 with several Russian banks, including VTB Bank, to replace financing after EU sanctions disrupted the original project contracts. The judgment notes that most of these banks, including VTB, are subject to EU sanctions."
+    },
+    "negative_or_cautionary_points": [
+      "The trading relationship is with EuroChem NW2, a subsidiary, not directly with the parent Eurochem.",
+      "The loan agreement is mentioned as a factual background in a judicial decision; its specific terms, amounts, and current status are not detailed.",
+      "The agreement dates from 2020, with amendments, and the current status of the loan (e.g., outstanding balance) is not provided.",
+      "VTB Bank is under EU sanctions, which may restrict or affect the relationship."
+    ]
+  },
+  {
+    "canonical_name": "Zakłady Azotowe Anwil",
+    "entity_name_raw": "Zakłady Azotowe Anwil SA",
+    "entity_type_guess": "company",
+    "classification": "probable_connection",
+    "connection_narrative": "Zakłady Azotowe Anwil SA is listed as a Community producer of ammonium nitrate in the EU anti-dumping proceeding against Russian imports, while Eurochem is one of the Russian exporting producers subject to the investigation. Both entities are parties to the same trade dispute (Council Regulation (EC) No 661/2008). The relationship is adversarial and arises from their roles in the anti-dumping proceeding, not from any direct commercial transaction. The source text confirms Zakłady Azotowe Anwil SA as a Community producer ('Zakłady Azotowe Anwil SA (Włockławek, Poland),') and Eurochem as an exporting producer ('EuroChem'), but provides no evidence of a contractual or transactional relationship between them.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "Zakłady Azotowe Anwil SA (Włockławek, Poland),",
+        "Open Joint Stock Company (OJSC) Mineral and Chemical Company ‘EuroChem’ (‘EuroChem’), an exporting producer of AN in Russia."
+      ]
+    },
+    "source_narrative": {
+      "file_id": "de0f13a4371d63db",
+      "target_company": "Eurochem",
+      "source_url": "https://www.legislation.gov.uk/eur/2008/661/contents/data.html",
+      "source_type": "government source",
+      "source_origin_summary": "EU Council Regulation imposing anti-dumping duties on ammonium nitrate from Russia, including detailed findings on Eurochem as an exporting producer and listing various Community producers.",
+      "date_last_updated": "2026-07-02",
+      "relevant_country": "Russia",
+      "source_text_summary": "The regulation identifies Eurochem as a Russian exporter of ammonium nitrate subject to anti-dumping measures and lists Zakłady Azotowe Anwil SA as one of the Community producers of the like product, making them participants in the same anti-dumping investigation."
+    },
+    "negative_or_cautionary_points": [
+      "The relationship is not a direct commercial transaction; it is an adversarial link through an anti-dumping proceeding.",
+      "No evidence of any contract, shipment, payment, or other direct business dealing between the two companies.",
+      "The source is a legal regulation, not a transactional record, providing limited evidentiary weight regarding direct trading relationships."
+    ]
+  },
+  {
+    "canonical_name": "Zakłady Azotowe Puławy",
+    "entity_name_raw": "Zakłady Azotowe Puławy",
+    "entity_type_guess": "company",
+    "classification": "direct_connection",
+    "connection_narrative": "Zakłady Azotowe Puławy is a Polish Community producer that replied to the expiry review questionnaire in the anti-dumping investigation concerning ammonium nitrate from Russia, in which EuroChem was the exporting producer under review. Both are counterparties in the same trade dispute, as the regulation documents the investigation and the imposition of duties on EuroChem. No direct commercial transactions between the two are indicated; the connection is solely their involvement as opposing parties in the anti-dumping proceeding.",
+    "evidence_analysis": {
+      "source_text_snippets": [
+        "As for the expiry review replies to the questionnaire were received from: ... Zakłady Azotowe Puławy (Poland).",
+        "Zakłady Azotowe Puławy SA (Puławy, Poland)"
+      ]
+    },
+    "source_narrative": {
+      "file_id": "de0f13a4371d63db",
+      "target_company": "Eurochem",
+      "source_url": "https://www.legislation.gov.uk/eur/2008/661/contents/data.html",
+      "source_type": "government source",
+      "source_origin_summary": "EU Council Regulation (EC) No 661/2008 imposing anti-dumping duties on ammonium nitrate from Russia, documenting the investigation and listing involved parties.",
+      "date_last_updated": "2026-07-02",
+      "relevant_country": "Russia",
+      "source_text_summary": "The regulation names EuroChem as an exporting producer and Zakłady Azotowe Puławy as a Community producer that cooperated in the expiry review investigation."
+    },
+    "negative_or_cautionary_points": [
+      "The relationship is limited to being counterparties in an anti-dumping investigation; no direct commercial exchange such as sales or contracts between the entities is evidenced.",
+      "The regulation itself is a legal document from 2008, and the investigation periods were earlier (2004-2007), so the relevance may be historical."
+    ]
+  }
+]
